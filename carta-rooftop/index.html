@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Carta · Alimor Rooftop · Sede La Doctora</title>
+<meta name="description" content="Carta de Alimor Rooftop, Sede La Doctora (Sabaneta): entradas, papas, entre panes, carnes al barril, jugos y limonadas.">
+<meta name="theme-color" content="#2B3F4C">
+<meta property="og:title" content="Carta · Alimor Rooftop">
+<meta property="og:description" content="Entradas, papas, entre panes, carnes al barril, jugos y limonadas. Sede La Doctora, Sabaneta.">
+<meta property="og:image" content="https://mercadeocafealimor-bit.github.io/brochure-digital/carta-rooftop/img/og.jpg">
+<meta property="og:url" content="https://mercadeocafealimor-bit.github.io/brochure-digital/carta-rooftop/">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playball&family=Lobster+Two:ital,wght@1,700&family=Poppins:wght@400;500;600&family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,600;1,6..12,400&display=swap" rel="stylesheet">
+<style>
+:root{--p1:#2B3F4C;--p2:#182C3D;--cream:#EBDCD0;--cream2:#DACCBE;--peach:#E5B7A3;--terra:#BC8573}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px;-webkit-text-size-adjust:100%}
+html{background:#1B2F40}
+body{color:var(--cream);font-family:'Nunito Sans',system-ui,sans-serif;min-height:100vh;
+  background:linear-gradient(180deg,#2B3F4C 0,#22364A 600px,#1B2F40 1400px,#1B2F40 100%)}
+body::before{content:"";position:fixed;inset:0;z-index:0;opacity:.09;mix-blend-mode:overlay;pointer-events:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+a{color:inherit}
+.wrap{position:relative;z-index:1;max-width:640px;margin:0 auto;padding:0 22px}
+
+/* encabezado */
+.hero{position:relative;text-align:center;padding:54px 0 26px;overflow:hidden}
+.rama{position:absolute;top:-34px;width:min(46vw,250px);opacity:.6;pointer-events:none;z-index:0}
+.rama.l{left:-46px;transform:rotate(200deg) scaleX(-1)}
+.rama.r{right:-46px;transform:rotate(160deg)}
+.hero img.logo{position:relative;z-index:1;display:block;margin:0 auto;width:min(52vw,230px);height:auto}
+.sede{position:relative;z-index:1;font-family:'Playball',cursive;color:var(--peach);font-size:clamp(34px,9vw,46px);line-height:1;margin-top:12px}
+.lema{position:relative;z-index:1;font-family:'Poppins';text-transform:uppercase;letter-spacing:.32em;font-size:11.5px;color:var(--cream2);opacity:.75;margin-top:12px}
+
+/* navegación */
+nav{position:sticky;top:0;z-index:5;background:rgba(32,50,66,.86);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(188,133,115,.22)}
+nav .in{max-width:640px;margin:0 auto;display:flex;gap:22px;overflow-x:auto;padding:0 22px;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}
+@media (min-width:600px){nav .in{-webkit-mask-image:none;mask-image:none;justify-content:center}}
+nav .in::-webkit-scrollbar{display:none}
+nav a{flex:none;text-decoration:none;font-family:'Poppins';font-weight:500;font-size:14.5px;color:var(--cream2);padding:16px 0 14px;position:relative;white-space:nowrap}
+nav a.on{color:var(--peach)}
+nav a.on::after{content:"";position:absolute;left:-2px;right:-2px;bottom:8px;height:4px;border-radius:50% 40% 60% 45%;background:var(--terra);transform:rotate(-1.2deg)}
+
+/* secciones */
+main{padding:30px 0 10px}
+.sec{position:relative;margin-bottom:40px}
+.shead{display:flex;align-items:center;min-height:56px}
+.shead h2{font-family:'Lobster Two',cursive;font-style:italic;font-weight:700;color:var(--peach);font-size:clamp(36px,10vw,46px);line-height:1.05}
+.hasphoto .shead{align-items:flex-end}
+.hasphoto .stroke{margin-top:-4px}
+.stroke{display:block;width:150px;height:13px;fill:var(--terra);opacity:.85;margin:6px 0 20px}
+.blob{flex:none;margin-left:auto;width:clamp(92px,26vw,130px);aspect-ratio:1.12;border-radius:58% 42% 55% 45% / 46% 58% 42% 54%;overflow:hidden;box-shadow:0 0 0 2px rgba(229,183,163,.75),0 10px 24px rgba(0,0,0,.35)}
+.blob img{width:100%;height:100%;object-fit:cover;display:block;transform:scale(1.05)}
+.intro{font-style:italic;color:var(--cream2);opacity:.9;font-size:15.5px;line-height:1.45;margin:-8px 0 18px}
+ul{list-style:none}
+.item{margin-bottom:20px}
+.row{display:flex;align-items:baseline;gap:10px}
+.item h3{font-family:'Poppins';font-weight:600;font-size:17.5px;color:var(--cream);line-height:1.3}
+.item h3 .g{font-family:'Nunito Sans';font-weight:400;font-size:.82em;color:var(--cream2);opacity:.8;margin-left:3px;white-space:nowrap}
+.dots{flex:1;min-width:16px;border-bottom:1.5px dotted rgba(188,133,115,.6);transform:translateY(-5px)}
+.price{font-family:'Poppins';font-weight:600;font-size:17.5px;color:var(--peach);white-space:nowrap}
+.item p{color:var(--cream2);opacity:.92;font-size:15px;line-height:1.5;margin-top:4px}
+.sabores{font-family:'Poppins';font-weight:500;color:var(--peach);letter-spacing:.14em;text-transform:uppercase;font-size:12.5px;margin-top:-6px}
+
+
+/* pie con montañas */
+footer{position:relative;z-index:1;margin-top:10px;text-align:center;padding:clamp(170px,44vw,300px) 22px calc(40px + env(safe-area-inset-bottom));
+  background:url(img/montanas.webp) center bottom/cover no-repeat}
+footer::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#1B2F40 0%,rgba(27,47,64,0) 30%,rgba(20,36,46,0) 55%,rgba(18,32,42,.85) 100%)}
+footer>*{position:relative}
+.cta{font-family:'Playball',cursive;color:var(--peach);font-size:clamp(30px,8vw,40px);text-shadow:0 2px 10px rgba(0,0,0,.45)}
+.wa{display:inline-flex;align-items:center;gap:10px;margin:16px 0 18px;padding:14px 26px;border-radius:999px;background:var(--terra);color:#fff;text-decoration:none;font-family:'Poppins';font-weight:600;font-size:16px;box-shadow:0 10px 24px rgba(0,0,0,.3)}
+.wa svg,.dir svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.dir{display:inline-flex;align-items:center;gap:8px;font-family:'Poppins';font-size:14.5px;color:var(--cream);text-decoration:none;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+.dir svg{stroke:var(--peach)}
+.fine{font-size:12px;color:var(--cream2);opacity:.75;margin-top:14px;text-shadow:0 1px 6px rgba(0,0,0,.6)}
+
+/* animaciones */
+@media (prefers-reduced-motion:no-preference){
+  .hero .logo{animation:up 1s cubic-bezier(.2,.7,.2,1) both .1s}
+  .hero .sede{animation:up 1s cubic-bezier(.2,.7,.2,1) both .35s}
+  .hero .lema{animation:up 1s cubic-bezier(.2,.7,.2,1) both .55s}
+  .rama.l{animation:inL 1.4s cubic-bezier(.2,.7,.2,1) both,swayL 7s ease-in-out 1.4s infinite alternate}
+  .rama.r{animation:inR 1.4s cubic-bezier(.2,.7,.2,1) both,swayR 7.5s ease-in-out 1.4s infinite alternate}
+  @keyframes up{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+  @keyframes inL{from{opacity:0;transform:translate(-60px,-40px) rotate(185deg) scaleX(-1)}to{opacity:.6;transform:rotate(200deg) scaleX(-1)}}
+  @keyframes inR{from{opacity:0;transform:translate(60px,-40px) rotate(175deg)}to{opacity:.6;transform:rotate(160deg)}}
+  @keyframes swayL{from{transform:rotate(200deg) scaleX(-1)}to{transform:rotate(204deg) scaleX(-1)}}
+  @keyframes swayR{from{transform:rotate(160deg)}to{transform:rotate(156deg)}}
+  .js .shead h2,.js .stroke,.js .intro,.js .item,.js .sabores,.js .blob{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+  .js .stroke{transform:scaleX(0);transform-origin:left;transition:transform .9s cubic-bezier(.2,.7,.2,1) .15s,opacity .4s}
+  .js .blob{transform:scale(.6) rotate(-12deg);transition:opacity .8s,transform 1s cubic-bezier(.3,1.4,.5,1) .1s}
+  .js .sec.in .shead h2,.js .sec.in .stroke,.js .sec.in .intro,.js .sec.in .item,.js .sec.in .sabores,.js .sec.in .blob{opacity:1;transform:none}
+  .js .sec.in .item:nth-child(1){transition-delay:.2s}.js .sec.in .item:nth-child(2){transition-delay:.3s}.js .sec.in .item:nth-child(3){transition-delay:.4s}
+  .js .sec.in .item:nth-child(4){transition-delay:.5s}.js .sec.in .item:nth-child(5){transition-delay:.6s}.js .sec.in .item:nth-child(6){transition-delay:.7s}
+  footer{background-attachment:scroll}
+  .js footer .cta,.js footer .wa,.js footer .dir{opacity:0;transform:translateY(16px);transition:opacity .8s,transform .8s cubic-bezier(.2,.7,.2,1)}
+  .js footer.in .cta,.js footer.in .wa,.js footer.in .dir{opacity:1;transform:none}
+  .js footer.in .wa{transition-delay:.2s}.js footer.in .dir{transition-delay:.35s}
+  .wa{animation:pulse 2.8s ease-in-out 2s infinite}
+  @keyframes pulse{0%,100%{box-shadow:0 10px 24px rgba(0,0,0,.3),0 0 0 0 rgba(188,133,115,.5)}50%{box-shadow:0 10px 24px rgba(0,0,0,.3),0 0 0 12px rgba(188,133,115,0)}}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <img class="rama l" src="img/albahaca.webp" alt="" aria-hidden="true"><img class="rama r" src="img/albahaca.webp" alt="" aria-hidden="true">
+  <div class="wrap">
+    <img class="logo" src="img/logo-rooftop.webp" alt="Alimor Rooftop" width="640" height="495">
+    <h1 class="sede">Sede La Doctora</h1>
+    <p class="lema">Nuestra carta</p>
+  </div>
+</header>
+<nav aria-label="Secciones de la carta"><div class="in"><a href="#entradas">Entradas</a><a href="#papas">Papas</a><a href="#entre-panes">Entre panes</a><a href="#carnes-al-barril">Carnes al barril</a><a href="#bebidas">Bebidas</a></div></nav>
+<main class="wrap"><section id="entradas" class="sec hasphoto"><div class="shead"><h2>Entradas</h2><div class="blob"><img src="img/nachos.webp" alt="" loading="lazy" width="200" height="200"></div></div><svg class="stroke" viewBox="0 0 300 14" preserveAspectRatio="none" aria-hidden="true"><path d="M2 9 C40 5 90 4 150 5 C210 6 260 4 298 2 C262 8 210 10 150 10 C95 10 45 11 2 9Z"/></svg><ul><li class="item"><div class="row"><h3>Entrada de nachos</h3><span class="dots" aria-hidden="true"></span><span class="price">$35.000</span></div><p>Deliciosos nachos con guacamole, queso crema, pico de gallo, fríjol caraota refrito con un toque especial de ají picante y queso derretido. ¡Un sabor irresistible!</p></li><li class="item"><div class="row"><h3>Mini empanadas x 8 und</h3><span class="dots" aria-hidden="true"></span><span class="price">$21.500</span></div><p>8 mini empanadas acompañadas de guacamole y hogao.</p></li><li class="item"><div class="row"><h3>Mini palitos de queso x 6 und</h3><span class="dots" aria-hidden="true"></span><span class="price">$21.500</span></div><p>6 mini palitos de queso fritos acompañados de salsas de la casa.</p></li></ul></section><section id="papas" class="sec"><div class="shead"><h2>Papas</h2></div><svg class="stroke" viewBox="0 0 300 14" preserveAspectRatio="none" aria-hidden="true"><path d="M2 9 C40 5 90 4 150 5 C210 6 260 4 298 2 C262 8 210 10 150 10 C95 10 45 11 2 9Z"/></svg><ul><li class="item"><div class="row"><h3>Papas pork</h3><span class="dots" aria-hidden="true"></span><span class="price">$39.500</span></div><p>Deliciosas papas a la francesa con mezcla de queso y maíz tierno, bondiola desmechada en salsa BBQ dulce, y un toque de tomate fresco, cilantro y aguacate.</p></li><li class="item"><div class="row"><h3>Salchipapas</h3><span class="dots" aria-hidden="true"></span><span class="price">$37.500</span></div><p>Ricas papas a la francesa con salchicha ranchera, queso mozzarella, maicitos, tocineta y nuestra deliciosa salsa de la casa.</p></li><li class="item"><div class="row"><h3>Papas Alimor</h3><span class="dots" aria-hidden="true"></span><span class="price">$35.000</span></div><p>Cascos de papa frita salteados en páprika, gratinados con queso mozzarella, acompañados de guacamole, queso crema, tocineta y nachos.</p></li></ul></section><section id="entre-panes" class="sec hasphoto"><div class="shead"><h2>Entre panes</h2><div class="blob"><img src="img/hamburguesa.webp" alt="" loading="lazy" width="200" height="200"></div></div><svg class="stroke" viewBox="0 0 300 14" preserveAspectRatio="none" aria-hidden="true"><path d="M2 9 C40 5 90 4 150 5 C210 6 260 4 298 2 C262 8 210 10 150 10 C95 10 45 11 2 9Z"/></svg><ul><li class="item"><div class="row"><h3>Hamburguesa de la casa</h3><span class="dots" aria-hidden="true"></span><span class="price">$39.500</span></div><p>Carne artesanal de la casa, queso mozzarella, tocineta, cebolla caramelizada, lechuga crespa, tomate fresco y salsa de ajo de la casa, acompañada de papas a la francesa o papas casco.</p></li></ul></section><section id="carnes-al-barril" class="sec"><div class="shead"><h2>Carnes al barril</h2></div><svg class="stroke" viewBox="0 0 300 14" preserveAspectRatio="none" aria-hidden="true"><path d="M2 9 C40 5 90 4 150 5 C210 6 260 4 298 2 C262 8 210 10 150 10 C95 10 45 11 2 9Z"/></svg><p class="intro">Acompañadas de mezclum, tomate, parmesano y balsámico, con arepa y papa criolla o en casco.</p><ul><li class="item"><div class="row"><h3>Bondiola <span class="g">240 g</span></h3><span class="dots" aria-hidden="true"></span><span class="price">$42.000</span></div></li><li class="item"><div class="row"><h3>Costillas <span class="g">250 g</span></h3><span class="dots" aria-hidden="true"></span><span class="price">$48.000</span></div></li><li class="item"><div class="row"><h3>Pork belly <span class="g">240 g</span></h3><span class="dots" aria-hidden="true"></span><span class="price">$47.000</span></div></li><li class="item"><div class="row"><h3>Mix de cortes <span class="g">300 g</span></h3><span class="dots" aria-hidden="true"></span><span class="price">$55.000</span></div></li><li class="item"><div class="row"><h3>Mix para dos <span class="g">550 g</span></h3><span class="dots" aria-hidden="true"></span><span class="price">$95.000</span></div></li><li class="item"><div class="row"><h3>Picada Alimor <span class="g">1.250 g</span></h3><span class="dots" aria-hidden="true"></span><span class="price">$178.000</span></div><p>Bondiola, costilla, pork belly y chorizo.</p></li></ul></section><div id="bebidas" class="bebidas"><section id="jugos" class="sec"><div class="shead"><h2>Jugos</h2></div><svg class="stroke" viewBox="0 0 300 14" preserveAspectRatio="none" aria-hidden="true"><path d="M2 9 C40 5 90 4 150 5 C210 6 260 4 298 2 C262 8 210 10 150 10 C95 10 45 11 2 9Z"/></svg><ul><li class="item"><div class="row"><h3>Jugo en leche</h3><span class="dots" aria-hidden="true"></span><span class="price">$15.000</span></div></li><li class="item"><div class="row"><h3>Jugo en agua</h3><span class="dots" aria-hidden="true"></span><span class="price">$13.000</span></div></li></ul><p class="sabores">Mora · Fresa · Maracuyá</p></section><section id="limonadas" class="sec"><div class="shead"><h2>Limonadas</h2></div><svg class="stroke" viewBox="0 0 300 14" preserveAspectRatio="none" aria-hidden="true"><path d="M2 9 C40 5 90 4 150 5 C210 6 260 4 298 2 C262 8 210 10 150 10 C95 10 45 11 2 9Z"/></svg><ul><li class="item"><div class="row"><h3>Limonada natural</h3><span class="dots" aria-hidden="true"></span><span class="price">$10.000</span></div></li><li class="item"><div class="row"><h3>Limonada de cereza</h3><span class="dots" aria-hidden="true"></span><span class="price">$16.000</span></div></li><li class="item"><div class="row"><h3>Limonada de hierbabuena</h3><span class="dots" aria-hidden="true"></span><span class="price">$12.000</span></div></li><li class="item"><div class="row"><h3>Limonada de café</h3><span class="dots" aria-hidden="true"></span><span class="price">$16.000</span></div></li></ul></section></div></main>
+<footer>
+  <p class="cta">Te esperamos en el rooftop</p>
+  <a class="wa" href="https://wa.me/573203721283?text=Hola%2C%20vengo%20de%20la%20carta%20de%20Alimor%20Rooftop" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .9c-1-.4-2.4-1.8-2.8-2.8l.9-1-1-2z"/></svg> Escríbenos: 320 372 1283</a><br>
+  <a class="dir" href="https://www.google.com/maps/search/?api=1&query=Calle%2078C%20Sur%20%2347G-10%2C%20Sabaneta" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg> Calle 78C Sur #47G-10, Sabaneta</a>
+  <p class="fine">Alimor Café Resto Bar · Precios en pesos colombianos</p>
+</footer>
+<script>
+document.documentElement.classList.add('js');
+const secs=[...document.querySelectorAll('.sec,footer')];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -6% 0px',threshold:.05});
+secs.forEach(s=>io.observe(s));
+const links=[...document.querySelectorAll('nav a')];
+const targets=links.map(a=>document.querySelector(a.getAttribute('href')));
+function mark(){let y=window.scrollY+90,cur=0;targets.forEach((t,i)=>{if(t&&t.offsetTop<=y)cur=i});
+  if(window.innerHeight+window.scrollY>=document.body.scrollHeight-4)cur=links.length-1;
+  links.forEach((a,i)=>a.classList.toggle('on',i===cur));
+  const on=links[cur];if(on){const n=on.parentElement;const l=on.offsetLeft-n.clientWidth/2+on.clientWidth/2;if(Math.abs(n.scrollLeft-l)>30)n.scrollTo({left:l,behavior:'smooth'})}}
+addEventListener('scroll',mark,{passive:true});mark();
+const ft=document.querySelector('footer');if(!matchMedia('(prefers-reduced-motion: reduce)').matches){addEventListener('scroll',()=>{const r=ft.getBoundingClientRect();const k=Math.max(0,Math.min(1,1-r.top/innerHeight));ft.style.backgroundPosition='center calc(100% + '+Math.round((1-k)*40)+'px)'},{passive:true})}
+</script>
+</body>
+</html>
