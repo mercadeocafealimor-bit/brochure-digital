@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Eventos en Alimor · Café Resto Bar Sabaneta</title>
-<meta name="description" content="Celebra con nosotros: cumpleaños, baby showers, bodas, grados y eventos empresariales en Alimor Café Resto Bar, Sabaneta. Nosotros decoramos y armamos el menú contigo.">
+<title>Eventos en Alimor · Café Resto Bar y Alimor Rooftop, Sabaneta</title>
+<meta name="description" content="Celebra con nosotros: cumpleaños, baby showers, bodas, grados y eventos empresariales en Alimor Café Resto Bar y en nuestra nueva sede, Alimor Rooftop (Mall La Doctora), Sabaneta. Pizzas de horno, decoración y menú a tu medida.">
 <meta name="theme-color" content="#273047">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Eventos en Alimor · Y sí… lo decoramos">
-<meta property="og:description" content="Celebraciones y reuniones empresariales en Alimor Café Resto Bar, Sabaneta. Cotiza tu evento por WhatsApp.">
+<meta property="og:description" content="Celebraciones y reuniones empresariales en Alimor Café Resto Bar y Alimor Rooftop, Sabaneta. Cotiza tu evento por WhatsApp.">
 <meta property="og:image" content="https://mercadeocafealimor-bit.github.io/brochure-digital/assets/img/og-boda.jpg">
 <meta property="og:url" content="https://mercadeocafealimor-bit.github.io/brochure-digital/">
 <meta name="twitter:card" content="summary_large_image">
@@ -152,6 +152,40 @@ section{position:relative;padding:96px 0}
 .tortas p{font-size:clamp(16px,2vw,19px);margin-top:10px}
 .tortas .script{font-size:clamp(26px,3.6vw,34px);margin-top:10px;display:block;color:#D9A47F}
 
+
+/* ================= NUEVA SEDE ROOFTOP ================= */
+.new-sede{display:inline-flex;align-items:center;gap:10px;margin-top:16px;padding:9px 18px 9px 9px;border-radius:999px;background:var(--navy);color:#fff;font-weight:600;font-size:clamp(13px,1.9vw,16px);transition:transform .4s var(--ease),background .4s}
+.new-sede:hover{transform:translateY(-3px);background:var(--navy-2)}
+.new-sede b{background:var(--copper);border-radius:999px;padding:4px 12px;font-size:.78em;letter-spacing:.18em;text-transform:uppercase}
+.rt{background:var(--navy);color:#E9E2DB;overflow:hidden;padding-bottom:0}
+.rt .t-serif{color:#fff}
+.rt .eyebrow{color:#D9A47F}
+.rt .lead{color:#E9E2DB}
+.rt-head{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center}
+.rt-logo{width:clamp(120px,20vw,210px);height:auto}
+.rt .wide-photo .mask{background:var(--navy-2)}
+.rt .arch{background:var(--navy);border-color:rgba(212,178,154,.55)}
+.rt .space h4{color:#fff}
+.rt .space p{color:#C9C3BC}
+.rt-spaces{margin-top:48px}
+.rt-spaces .arch .ph{aspect-ratio:4/4.6}
+.rt .ic{background:rgba(255,255,255,.08);color:#F4EBE4}
+.rt .icon-item b{color:#F4EBE4}
+.rt-mount{display:block;width:100%;height:clamp(140px,24vw,280px);object-fit:cover;object-position:center 70%;margin-top:40px;
+  -webkit-mask:linear-gradient(transparent,#000 45%);mask:linear-gradient(transparent,#000 45%)}
+
+/* ================= PIZZAS ================= */
+.pz-group{margin-top:52px;text-align:center;font-family:var(--script);color:var(--copper);font-size:clamp(30px,4.4vw,42px);font-weight:600}
+.pz-group span{display:inline-flex;align-items:center;gap:18px}
+.pz-group span::before,.pz-group span::after{content:"";width:clamp(40px,10vw,110px);height:1.5px;background:linear-gradient(90deg,transparent,var(--copper-soft))}
+.pz-group span::after{transform:scaleX(-1)}
+.pizzas{display:grid;grid-template-columns:repeat(3,1fr);gap:38px clamp(16px,3vw,30px);margin-top:26px}
+.dish.pz{text-align:center}
+.dish.pz .arch{border-radius:999px 999px 26px 26px}
+.dish.pz .arch .ph{aspect-ratio:4/4.6;border-radius:999px 999px 18px 18px}
+.dish.pz h4{font-size:clamp(19px,2.4vw,26px)}
+.dish.pz p{font-size:clamp(14px,1.6vw,16px)}
+
 /* ================= DESAYUNOS ================= */
 .wide-photo{position:relative;margin-top:44px;aspect-ratio:16/7.5;width:100%}
 .wide-photo .mask{position:absolute;inset:0;overflow:hidden;
@@ -268,6 +302,12 @@ footer .tag{width:100%;text-align:center;margin-top:18px;font-family:var(--scrip
   .card{padding:30px 26px}
   .deco{flex-direction:column;align-items:flex-start;gap:16px}
   .tortas{grid-template-columns:1fr;text-align:left}
+  .pizzas{grid-template-columns:1fr 1fr;gap:30px 14px}
+  .pizzas>.pz:last-child:nth-child(odd){grid-column:1/-1;width:calc(50% - 7px);justify-self:center}
+  .dish.pz p{font-size:13px}
+  .rt-head{grid-template-columns:1fr}
+  .rt-logo{width:130px}
+  .rt-spaces{grid-template-columns:repeat(3,1fr);gap:10px}
   .wide-photo{aspect-ratio:4/3}
   .mini-gallery{grid-template-columns:1fr 1fr;gap:12px}
   .qr-box{grid-template-columns:1fr;text-align:center}
@@ -303,6 +343,7 @@ footer .tag{width:100%;text-align:center;margin-top:18px;font-family:var(--scrip
     <symbol id="i-ig" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="4" y="4" width="24" height="24" rx="7"/><circle cx="16" cy="16" r="5.5"/><circle cx="23" cy="9" r="1.2" fill="currentColor" stroke="none"/></symbol>
     <symbol id="i-heart" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M24 41S6 30 6 17a9 9 0 0 1 18-2 9 9 0 0 1 18 2c0 13-18 24-18 24Z"/></symbol>
     <symbol id="i-sprig" viewBox="0 0 70 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"><path d="M2 13h66"/><path d="M35 13c-2-6-6-9-11-9 1 5 5 8 11 9Z"/><path d="M35 13c2-6 6-9 11-9-1 5-5 8-11 9Z"/><path d="M35 13V3"/></symbol>
+    <symbol id="i-pizza" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M24 43 6 12c11-6 25-6 36 0Z"/><path d="M9 17c9-4.5 21-4.5 30 0"/><circle cx="20" cy="22" r="2.4"/><circle cx="28" cy="26" r="2.4"/><circle cx="23" cy="32" r="2"/></symbol>
     <symbol id="i-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></symbol>
   </defs>
 </svg>
@@ -343,6 +384,7 @@ footer .tag{width:100%;text-align:center;margin-top:18px;font-family:var(--scrip
       <span>Café Resto Bar</span>
     </div>
     <p class="place" data-anim="up" style="--d:320ms">Sabaneta</p>
+    <a class="new-sede" href="#rooftop" data-anim="up" style="--d:420ms"><b>Nuevo</b> Ahora también en Alimor Rooftop · Mall La Doctora</a>
     <div class="wrap">
       <div class="icons stagger" data-stagger>
         <div class="icon-item"><div class="ic"><svg><use href="#i-cake"/></svg></div><b>Celebraciones</b></div>
@@ -393,7 +435,7 @@ footer .tag{width:100%;text-align:center;margin-top:18px;font-family:var(--scrip
     </div>
 
     <div class="center" style="margin-top:84px">
-      <p class="eyebrow dots" data-anim="blur">Nuestros espacios</p>
+      <p class="eyebrow dots" data-anim="blur">Sede Resto Bar</p>
       <svg class="sprig" data-anim="zoom"><use href="#i-sprig"/></svg>
     </div>
     <div class="spaces">
@@ -414,34 +456,105 @@ footer .tag{width:100%;text-align:center;margin-top:18px;font-family:var(--scrip
   <div class="blob" aria-hidden="true"><svg viewBox="0 0 100 60" preserveAspectRatio="none"><path fill="currentColor" d="M0 18C18 4 34 2 52 10S84 22 100 6V60H0Z"/></svg></div>
 </section>
 
+<!-- ================= 2B · NUEVA SEDE ROOFTOP ================= -->
+<section id="rooftop" class="rt">
+  <div class="wrap">
+    <div class="rt-head">
+      <div>
+        <p class="eyebrow" data-anim="left">Nueva sede · Mall La Doctora</p>
+        <h2 style="margin-top:8px"><span class="t-black" data-anim="left" style="--d:100ms;display:block">Celebra en lo alto</span><span class="t-serif" data-anim="left" style="--d:220ms;display:block">en Alimor Rooftop</span></h2>
+      </div>
+      <img class="rt-logo" src="assets/img/logo-rooftop.webp" alt="Alimor Rooftop" data-anim="zoom" style="--d:300ms" loading="lazy">
+    </div>
+    <p class="lead" data-anim="up" style="--d:300ms">Terraza al aire libre rodeada de verde, lounge y nuestro horno de pizzas. El mismo cariño de Alimor, ahora con vista a Sabaneta.</p>
+
+    <div class="wide-photo" data-anim="zoom">
+      <div class="mask"><img src="assets/img/rooftop-terraza-noche.webp" alt="Terraza de Alimor Rooftop de noche con mesas de madera y vista a la ciudad" loading="lazy" data-par="-0.07"></div>
+    </div>
+
+    <div class="spaces rt-spaces">
+      <figure class="space">
+        <div class="arch" data-anim="reveal"><div class="ph"><img src="assets/img/rooftop-terraza.webp" alt="Mesa larga montada para evento en la terraza de Alimor Rooftop" loading="lazy"></div></div>
+        <h4 data-anim="up">Terraza</h4><p data-anim="up" style="--d:80ms">Mesas largas para tu grupo</p>
+      </figure>
+      <figure class="space">
+        <div class="arch" data-anim="reveal" style="--d:150ms"><div class="ph"><img src="assets/img/rooftop-lounge.webp" alt="Lounge de Alimor Rooftop con sofás y lámpara colgante" loading="lazy"></div></div>
+        <h4 data-anim="up" style="--d:150ms">Lounge</h4><p data-anim="up" style="--d:230ms">Para conversar sin afán</p>
+      </figure>
+      <figure class="space">
+        <div class="arch" data-anim="reveal" style="--d:300ms"><div class="ph"><img src="assets/img/rooftop-horno.webp" alt="Pizzas recién salidas del horno de Alimor Rooftop" loading="lazy"></div></div>
+        <h4 data-anim="up" style="--d:300ms">Horno</h4><p data-anim="up" style="--d:380ms">Pizzas de masa madre</p>
+      </figure>
+    </div>
+
+    <div class="icons four stagger" data-stagger>
+      <div class="icon-item"><div class="ic"><svg><use href="#i-pizza"/></svg></div><b>Pizzas de horno</b></div>
+      <div class="icon-item"><div class="ic"><svg><use href="#i-fork"/></svg></div><b>Cortes</b></div>
+      <div class="icon-item"><div class="ic"><svg><use href="#i-cheers"/></svg></div><b>Cocteles</b></div>
+      <div class="icon-item"><div class="ic"><svg><use href="#i-cake"/></svg></div><b>Eventos</b></div>
+    </div>
+  </div>
+  <img class="rt-mount" src="assets/img/montanas-rooftop.webp" alt="" aria-hidden="true" loading="lazy">
+</section>
+
 <!-- ================= 3 · MENÚ PARA EVENTOS ================= -->
 <section id="menu">
   <img class="branch tl" src="assets/img/rama-cafe.webp" alt="" data-par="0.1">
   <div class="wrap">
     <p class="eyebrow" data-anim="left">Menú para eventos</p>
-    <h2 style="margin-top:8px"><span class="t-black" data-anim="left" style="--d:100ms;display:block">Para que nadie</span><span class="t-serif" data-anim="left" style="--d:220ms;display:block">se quede con antojo</span></h2>
-    <p class="lead" data-anim="up" style="--d:300ms">Algunos de los platos favoritos para tu evento. Armamos el menú contigo.</p>
+    <h2 style="margin-top:8px"><span class="t-black" data-anim="left" style="--d:100ms;display:block">Pizzas de horno</span><span class="t-serif" data-anim="left" style="--d:220ms;display:block">para compartir</span></h2>
+    <p class="lead" data-anim="up" style="--d:300ms">Masa madre, horneadas al momento en nuestro horno. Escoge las favoritas de tu grupo y armamos el menú contigo.</p>
 
-    <div class="dishes">
-      <article class="dish">
-        <div class="arch" data-anim="reveal"><div class="ph"><img src="assets/img/plato-chicharron.webp" alt="Entrada de chicharrón con canasticas de guacamole" loading="lazy"></div></div>
-        <h4 data-anim="up">Entrada de chicharrón</h4>
-        <p data-anim="up" style="--d:80ms">Pork belly crocante con canasticas de guacamole, ideal para compartir.</p>
+    <p class="pz-group" data-anim="blur"><span>Clásicas</span></p>
+    <div class="pizzas">
+      <article class="dish pz">
+        <div class="arch" data-anim="reveal"><div class="ph"><img src="assets/img/pizza-margherita.webp" alt="Pizza Margherita con albahaca fresca" loading="lazy"></div></div>
+        <h4 data-anim="up">Margherita</h4>
+        <p data-anim="up" style="--d:80ms">Salsa pomodoro, mozzarella, parmesano y albahaca fresca.</p>
       </article>
-      <article class="dish">
-        <div class="arch" data-anim="reveal" style="--d:150ms"><div class="ph"><img src="assets/img/plato-pasta.webp" alt="Pasta con pollo y champiñones y pan baguette" loading="lazy"></div></div>
-        <h4 data-anim="up" style="--d:150ms">Pasta pollo y champiñones</h4>
-        <p data-anim="up" style="--d:230ms">Pollo, champiñones, crema de leche y parmesano, con pan baguette.</p>
+      <article class="dish pz">
+        <div class="arch" data-anim="reveal" style="--d:150ms"><div class="ph"><img src="assets/img/pizza-pepperoni.webp" alt="Pizza de pepperoni" loading="lazy"></div></div>
+        <h4 data-anim="up" style="--d:150ms">Pepperoni</h4>
+        <p data-anim="up" style="--d:230ms">Salsa pomodoro, mozzarella y pepperoni.</p>
       </article>
-      <article class="dish">
-        <div class="arch" data-anim="reveal"><div class="ph"><img src="assets/img/plato-sanduche.webp" alt="Sánduche de la casa con papas chips" loading="lazy"></div></div>
-        <h4 data-anim="up">Sánduches de la casa</h4>
-        <p data-anim="up" style="--d:80ms">Pollo, bondiola, jamón y queso o tomate y dos quesos, con papas chips.</p>
+      <article class="dish pz">
+        <div class="arch" data-anim="reveal" style="--d:300ms"><div class="ph"><img src="assets/img/pizza-burrata.webp" alt="Pizza con burrata, jamón serrano y pesto" loading="lazy"></div></div>
+        <h4 data-anim="up" style="--d:300ms">Burrata</h4>
+        <p data-anim="up" style="--d:380ms">Base Margherita, jamón serrano, burrata y pesto.</p>
       </article>
-      <article class="dish">
-        <div class="arch" data-anim="reveal" style="--d:150ms"><div class="ph"><img src="assets/img/plato-papas-pork.webp" alt="Papas pork con bondiola desmechada, tomate, cilantro y aguacate" loading="lazy"></div></div>
-        <h4 data-anim="up" style="--d:150ms">Papas pork</h4>
-        <p data-anim="up" style="--d:230ms">Papas a la francesa con queso, bondiola desmechada, tomate, cilantro y aguacate.</p>
+    </div>
+
+    <p class="pz-group" data-anim="blur"><span>De autor</span></p>
+    <div class="pizzas">
+      <article class="dish pz">
+        <div class="arch" data-anim="reveal"><div class="ph"><img src="assets/img/pizza-melosa.webp" alt="Pizza Melosa de tres quesos" loading="lazy"></div></div>
+        <h4 data-anim="up">Melosa de tres quesos</h4>
+        <p data-anim="up" style="--d:80ms">Bechamel, mozzarella, stracciatella y queso azul, con manzana al vino tinto y tocineta.</p>
+      </article>
+      <article class="dish pz">
+        <div class="arch" data-anim="reveal" style="--d:150ms"><div class="ph"><img src="assets/img/pizza-hawaiana.webp" alt="Pizza hawaiana con porchetta y piña" loading="lazy"></div></div>
+        <h4 data-anim="up" style="--d:150ms">Hawaiana</h4>
+        <p data-anim="up" style="--d:230ms">Salsa pomodoro, mozzarella, porchetta y piña calada.</p>
+      </article>
+      <article class="dish pz">
+        <div class="arch" data-anim="reveal" style="--d:300ms"><div class="ph"><img src="assets/img/pizza-vegetariana.webp" alt="Pizza vegetariana con pimentón y cebolla roja" loading="lazy"></div></div>
+        <h4 data-anim="up" style="--d:300ms">Vegetariana</h4>
+        <p data-anim="up" style="--d:380ms">Pimentón, cebolla roja, berenjena, champiñones y albahaca. También vegana.</p>
+      </article>
+      <article class="dish pz">
+        <div class="arch" data-anim="reveal"><div class="ph"><img src="assets/img/pizza-delizia.webp" alt="Pizza Delizia con porchetta y champiñones" loading="lazy"></div></div>
+        <h4 data-anim="up">Delizia</h4>
+        <p data-anim="up" style="--d:80ms">Base Margherita, porchetta, champiñones y mermelada de pimentón.</p>
+      </article>
+      <article class="dish pz">
+        <div class="arch" data-anim="reveal" style="--d:150ms"><div class="ph"><img src="assets/img/pizza-green-bacon.webp" alt="Pizza Green and Bacon con burrata y pesto" loading="lazy"></div></div>
+        <h4 data-anim="up" style="--d:150ms">Green and Bacon</h4>
+        <p data-anim="up" style="--d:230ms">Pesto, mozzarella, champiñones, tocineta y burrata, con limón y balsámico.</p>
+      </article>
+      <article class="dish pz">
+        <div class="arch" data-anim="reveal" style="--d:300ms"><div class="ph"><img src="assets/img/pizza-cuatro-carnes.webp" alt="Pizza cuatro carnes" loading="lazy"></div></div>
+        <h4 data-anim="up" style="--d:300ms">Cuatro carnes</h4>
+        <p data-anim="up" style="--d:380ms">Base Margherita, salami, jamón, salchicha italiana y porchetta.</p>
       </article>
     </div>
 
@@ -552,7 +665,7 @@ footer .tag{width:100%;text-align:center;margin-top:18px;font-family:var(--scrip
       <svg class="chev"><use href="#i-chev"/></svg>
     </a>
 
-    <a class="btn-carta" data-anim="up" style="--d:120ms" href="https://eslacarta.com/alimor/" target="_blank" rel="noopener">
+    <a class="btn-carta" data-anim="up" style="--d:120ms" href="carta/">
       <svg><use href="#i-doc"/></svg> VER LA CARTA
     </a>
 
@@ -576,7 +689,7 @@ footer .tag{width:100%;text-align:center;margin-top:18px;font-family:var(--scrip
         </a>
       </div>
       <a class="rooftop" data-anim="up" href="https://wa.me/573226973601?text=Hola%2C%20quiero%20informaci%C3%B3n%20de%20Alimor%20Rooftop" target="_blank" rel="noopener">
-        <small>También en</small>
+        <small>Nueva sede</small>
         <strong>Alimor Rooftop</strong>
         <span class="place">Mall La Doctora · Sabaneta</span>
         <span class="call"><svg><use href="#i-wa"/></svg> Contáctanos · 322 697 3601</span>
