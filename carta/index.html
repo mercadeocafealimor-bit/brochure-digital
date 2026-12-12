@@ -22,6 +22,7 @@ body{font-family:'Nunito Sans',system-ui,sans-serif;color:var(--cream-t);overflo
 .stage{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:calc(40px + env(safe-area-inset-top)) 22px calc(28px + env(safe-area-inset-bottom));overflow:hidden}
 .stage video,.stage .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
 .stage .poster{background:url(img/bienvenida-poster.webp) center/cover}
+@media (max-aspect-ratio:1/1){.stage .poster{background-image:url(img/bienvenida-poster-vertical.webp)}}
 .stage::after{content:"";position:absolute;inset:0;z-index:1;background:
   radial-gradient(ellipse at 50% 42%,rgba(22,26,32,.35) 0,rgba(22,26,32,.7) 62%,rgba(22,26,32,.92) 100%),
   linear-gradient(180deg,rgba(22,26,32,.55) 0,rgba(22,26,32,.2) 30%,rgba(22,26,32,.6) 70%,#161A20 100%)}
@@ -58,7 +59,8 @@ h1{font-family:'Playball',cursive;font-weight:400;color:var(--cream);font-size:c
 <body>
 <main class="stage">
   <div class="poster" aria-hidden="true"></div>
-  <video autoplay muted loop playsinline preload="auto" poster="img/bienvenida-poster.webp" aria-hidden="true"><source src="img/bienvenida.mp4" type="video/mp4"></video>
+  <video id="bg" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
+  <script>(function(){var v=document.getElementById('bg'),vert=matchMedia('(max-aspect-ratio:1/1)').matches;v.poster=vert?'img/bienvenida-poster-vertical.webp':'img/bienvenida-poster.webp';v.src=vert?'img/bienvenida-vertical.mp4':'img/bienvenida.mp4';})();</script>
   <div class="in">
     <img class="logo" src="img/logo-crema.webp" alt="Alimor">
     <h1>Bienvenidos</h1>

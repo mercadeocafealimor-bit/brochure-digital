@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Carta · Alimor Rooftop · Mall La Doctora</title>
-<meta name="description" content="Carta de Alimor Rooftop, Mall La Doctora (Sabaneta): desayunos, entradas, entre panes, pastas, pizzas de horno, platos fuertes, bebidas y coctelería.">
+<meta name="description" content="Carta de Alimor Rooftop, Mall La Doctora (Sabaneta): desayunos, entradas, focaccias, pastas, pizzas de horno, platos fuertes, bebidas y coctelería.">
 <meta name="theme-color" content="#161A20">
 <meta property="og:title" content="Carta · Alimor Rooftop">
 <meta property="og:description" content="Pizzas de horno con masa madre, platos fuertes, coctelería y más. Mall La Doctora, Sabaneta.">
@@ -288,7 +288,7 @@ function item(x,rt){
   return `<div class="it" data-s="${esc((n+' '+(d||'')).toLowerCase())}"><div class="tx"><div class="row"><span class="nm">${esc(n)}${t}</span><span class="dots"></span><span class="pr">${money(p)}</span></div>${d?`<div class="ds">${esc(d)}</div>`:''}</div></div>`;
 }
 /* composición de la galería por sección; si no está aquí se elige según cuántas fotos haya */
-const GAL={desayunos:{t:'car'},entradas:{t:'dest'},papas:{t:'duo',inv:1},panes:{t:'duo'},pastas:{t:'dest',inv:1},'pizzas-horno':{t:'dest'},'pizzas-autor':{t:'car'}};
+const GAL={desayunos:{t:'car'},entradas:{t:'dest'},papas:{t:'duo',inv:1},pastas:{t:'dest',inv:1},'pizzas-horno':{t:'dest'},'pizzas-autor':{t:'car'},calientes:{t:'duo'},frias:{t:'dest'},limonadas:{t:'dest'},cocteles:{t:'duo',inv:1},cervezas:{t:'duo'}};
 const arrow=d=>`<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${d?'M9 5l7 7-7 7':'M15 5l-7 7 7 7'}"/></svg>`;
 function fig([n,p,,img],i,cls){
   return `<figure class="ph${cls?' '+cls:''}" data-img="img/${img}.webp" data-cap="${esc(n)}" data-pr="${esc(money(p))}"><div class="fr"><img loading="lazy" src="img/${img}.webp" alt="${esc(n)}"></div><figcaption>${i!=null?`<small>${String(i+1).padStart(2,'0')}</small>`:''}<b>${esc(n)}</b><em>${money(p)}</em></figcaption></figure>`;
