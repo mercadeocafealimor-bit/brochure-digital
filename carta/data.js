@@ -1,7 +1,8 @@
 /* Carta Alimor · datos. Edita nombres, precios y descripciones aquí.
    Precios de la sede Resto Bar tomados de eslacarta.com/alimor (actualizada 23 nov 2026).
    Secciones con rooftop:true = exclusivas de Alimor Rooftop (Mall La Doctora).
-   img: nombre del archivo en img/ (sin extensión .webp). */
+   img: nombre del archivo en img/ (sin extensión .webp). Las fotos ya no van pegadas a cada
+   producto: se muestran juntas en la galería de su sección (collage de platos). */
 window.CARTA = [
 { id:'brunch', grupo:'Mañanas', titulo:'Brunch', nota:'Lunes a viernes de 8:00 a. m. a 11:00 a. m. Sábados, domingos y festivos hasta las 2:00 p. m.', items:[
  ['Waffle salado',39500,'Waffle de yuca, queso crema, tomates confitados, tocineta crujiente y huevos a elección (revueltos o fritos).','waffle-salado'],
@@ -9,7 +10,7 @@ window.CARTA = [
  ['Margarita',38000,'Dos tostadas de pan campo selladas en huevo, con mozzarella, jamón, tocineta caramelizada, aguacate y lechuga. Con papaya fresca.','des-margarita'],
  ['Cacerola napolitana',34500,'Huevos en salsa napolitana con parmesano, pan brioche y brotes frescos.'],
  ['Desayuno Francés',32500,'Pan artesanal caramelizado con canela, miel y panela orgánica, fresas, arándanos, huevos revueltos, tocineta y queso crema.','des-portada'],
- ['Tostadas francesas',31500,'Pan artesanal caramelizado con canela, miel y panela orgánica, fresas, arándanos y queso crema. Tocineta caramelizada opcional +$4.000.','tostadas-francesas'],
+ ['Tostadas francesas',31500,'Pan artesanal caramelizado con canela, miel y panela orgánica, fresas, arándanos y queso crema. Tocineta caramelizada opcional +$4.000.'],
 ]},
 { id:'desayunos', grupo:'Mañanas', titulo:'Desayunos', items:[
  ['Tipo montañero',38500,'Fríjoles caseros con arroz, chicharrón crocante, chorizo, huevo en cacerola, arepa, madurito, maicitos y aguacate. Hogao opcional.','des-montanero'],
@@ -83,7 +84,7 @@ window.CARTA = [
  ['Rib Eye',76900,''],
  ['New York',61900,''],
  ['Solomito de res',59900,''],
- ['Salmón',79000,'Sobre una cama de mézclum y tomate uvalina, cubierto con criolla de mango.','salmon'],
+ ['Salmón',79000,'Sobre una cama de mézclum y tomate uvalina, cubierto con criolla de mango.'],
  /* ['Cañón de cerdo en salsa cremosa', PRECIO, 'Sobre puré de papa, con salsa de crema y vino tinto y ensalada de la casa.'], */
 ]},
 
