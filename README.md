@@ -4,6 +4,7 @@ Brochure web de eventos y reuniones de Alimor Café Resto Bar (Sabaneta), con an
 
 - Página: https://mercadeocafealimor-bit.github.io/brochure-digital/
 - Cotizaciones y reservas: WhatsApp 322 697 3601
-- Carta general (nueva): https://mercadeocafealimor-bit.github.io/brochure-digital/carta/  · datos en carta/data.js
+- Cartas (entrada con video para elegir sede): https://mercadeocafealimor-bit.github.io/brochure-digital/carta/
+  - Café Resto Bar: https://mercadeocafealimor-bit.github.io/brochure-digital/carta/resto-bar.html · datos en carta/data.js
+  - Alimor Rooftop (Mall La Doctora, tema oscuro): https://mercadeocafealimor-bit.github.io/brochure-digital/carta-rooftop/ · datos en carta-rooftop/data.js
 - Carta anterior: https://eslacarta.com/alimor/
-- Carta Alimor Rooftop (Sede La Doctora): https://mercadeocafealimor-bit.github.io/brochure-digital/carta-rooftop/
