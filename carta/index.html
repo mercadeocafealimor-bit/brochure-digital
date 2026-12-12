@@ -29,19 +29,9 @@ a{color:inherit}
 .wrap{max-width:720px;margin:0 auto;padding:0 18px}
 
 /* ---------- portada ---------- */
-.hero{position:relative;min-height:min(94vh,780px);display:flex;flex-direction:column;justify-content:flex-end;color:var(--cream-t);overflow:hidden;background:var(--petrol-d);z-index:1}
-.hero .mosaic{position:absolute;inset:0;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(4,1fr);gap:4px}
-.hero .mosaic div{background-size:cover;background-position:center}
-.hero .mosaic .a{grid-column:1/3;grid-row:1/3}
-.hero .mosaic .f{grid-column:2/4;grid-row:3/5}
-.hero .mosaic .g{display:none}
-@media (min-width:760px){
-  .hero .mosaic{grid-template-columns:repeat(5,1fr);grid-template-rows:repeat(2,1fr)}
-  .hero .mosaic .a{grid-column:1/3;grid-row:1/3}
-  .hero .mosaic .f{grid-column:auto;grid-row:auto}
-  .hero .mosaic .g{display:block}
-}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(54,62,74,.35) 0%,rgba(54,62,74,.1) 28%,rgba(54,62,74,.72) 58%,#363E4A 88%)}
+.hero{position:relative;min-height:min(92vh,760px);display:flex;flex-direction:column;justify-content:flex-end;color:var(--cream-t);overflow:hidden;background:var(--petrol-d);z-index:1}
+.hero .bg{position:absolute;inset:0;background:url(img/hero.webp) center 35%/cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(54,62,74,.55) 0%,rgba(54,62,74,.15) 30%,rgba(54,62,74,.7) 62%,#363E4A 100%)}
 .hero .in{position:relative;z-index:1;text-align:center;padding:0 22px 54px}
 .hero .logo{width:min(40vw,170px);margin:0 auto 18px;filter:drop-shadow(0 4px 18px rgba(0,0,0,.35))}
 .hero h1{font-family:'Playball',cursive;font-weight:400;font-size:clamp(52px,14vw,84px);line-height:.95;color:var(--cream)}
@@ -175,15 +165,7 @@ details .c ul{padding-left:18px;margin-bottom:8px}
 <body>
 
 <header class="hero">
-  <div class="mosaic" role="img" aria-label="Collage de platos de Alimor: pizzas, waffle, chicharrón, pasta, desayuno montañero y hamburguesa">
-    <div class="a" style="background-image:url(img/hero.webp);background-position:center 30%"></div>
-    <div style="background-image:url(img/waffle-salado.webp)"></div>
-    <div style="background-image:url(img/chicharron.webp)"></div>
-    <div style="background-image:url(img/pasta-pesto.webp)"></div>
-    <div style="background-image:url(img/des-montanero.webp)"></div>
-    <div class="f" style="background-image:url(img/hamburguesa.webp)"></div>
-    <div class="g" style="background-image:url(img/nachos.webp)"></div>
-  </div>
+  <div class="bg" role="img" aria-label="Pizzas de horno de Alimor"></div>
   <div class="in">
     <img class="logo" src="img/logo-crema.webp" alt="Alimor">
     <h1>Nuestra carta</h1>
