@@ -1,6 +1,6 @@
 /* Carta Alimor · datos. Edita nombres, precios y descripciones aquí.
    Precios de la sede Resto Bar tomados de eslacarta.com/alimor (actualizada 23 nov 2026).
-   Secciones con rooftop:true = exclusivas de Alimor Rooftop (Mall La Doctora).
+   Solo sede Resto Bar. Alimor Rooftop tiene su propia carta en carta-rooftop/.
    img: nombre del archivo en img/ (sin extensión .webp). Las fotos ya no van pegadas a cada
    producto: se muestran juntas en la galería de su sección (collage de platos). */
 window.CARTA = [
@@ -40,7 +40,7 @@ window.CARTA = [
  ['Pollo',37500,'Pollo desmechado con bechamel, mozzarella, lechuga y tomate.'],
  ['Jamón y queso',37500,'Jamón y mozzarella, con lechuga, tomate y salsa de la casa.'],
 ]},
-{ id:'pizzas', grupo:'Cocina', titulo:'Pizzas', sede:'Sede Resto Bar', nota:'Pizzas de la sede Resto Bar: masa artesanal crujiente, base de 24 cm, salsa napolitana artesanal y 8 porciones. En Alimor Rooftop la carta de pizzas es otra (más abajo).', items:[
+{ id:'pizzas', grupo:'Cocina', titulo:'Pizzas', nota:'Masa artesanal crujiente, base de 24 cm, salsa napolitana artesanal y 8 porciones.', items:[
  ['Pollo y champiñones',64000,'Pollo desmechado, champiñones y mozzarella derretida.'],
  ['Cretti',61500,'Mozzarella, jamón serrano, tomate cherry y maíz tierno.'],
  ['Jamón serrano',59500,'Mozzarella, jamón serrano y albahaca fresca.'],
@@ -57,35 +57,13 @@ window.CARTA = [
  ['Carbonara',40000,'Crema, parmesano, tocineta ahumada, maicitos y albahaca. Con baguette.'],
  ['Ensalada pasta Caesar',38500,'Penne, pollo de 130 g, mézclum, tomate uvalina, crotones, parmesano y salsa mediterránea.','ensalada'],
 ]},
-{ id:'barril', grupo:'Cocina', titulo:'Carnes al barril', sede:'Sede Resto Bar', nota:'Con ensalada de mézclum, tomate uvalina, parmesano y reducción de balsámico. Guarnición a elección: papa criolla o papa casco.', items:[
+{ id:'barril', grupo:'Cocina', titulo:'Carnes al barril', nota:'Con ensalada de mézclum, tomate uvalina, parmesano y reducción de balsámico. Guarnición a elección: papa criolla o papa casco.', items:[
  ['Picada Alimor al barril (1.250 g)',207500,'Bondiola, costilla de cerdo, pork belly y chorizo. Con arepa de media tela, papa criolla a las finas hierbas, chimichurri y BBQ.'],
  ['Mix de cortes para dos (550 g)',113500,'Pork belly, bondiola y costilla de cerdo, con arepa.'],
  ['Mix de cortes (300 g)',62500,'Pork belly, bondiola y costilla de cerdo, con arepa.'],
  ['Bondiola de cerdo (240 g)',48000,'Con chimichurri y arepa.'],
  ['Costillas de cerdo (250 g)',48000,'Bañadas en salsa BBQ.'],
  ['Pork belly (240 g)',48000,'Con chimichurri y arepa. La proporción de piel, grasa y carne varía en cada porción.'],
-]},
-
-/* ---------- EXCLUSIVO ALIMOR ROOFTOP ---------- */
-{ id:'pizzas-rooftop', grupo:'Rooftop', rooftop:true, titulo:'Pizzas de horno', sub:'Clásicas', nota:'Masa madre gourmet, horneada en nuestro horno del Rooftop.', items:[
- ['Margherita',58000,'Salsa pomodoro, mozzarella, parmesano rallado y albahaca fresca.','pz-margherita'],
- ['Pepperoni',62500,'Salsa pomodoro, mozzarella y pepperoni.','pz-pepperoni'],
- ['Burrata',65000,'Base Margherita, jamón serrano, burrata y pesto.','pz-burrata'],
-]},
-{ id:'pizzas-autor', grupo:'Rooftop', rooftop:true, titulo:'Pizzas de autor', items:[
- ['Melosa de tres quesos',64500,'Base blanca de bechamel, mozzarella, stracciatella y queso azul; manzanas escalfadas en vino tinto y tocineta crocante.','pz-melosa'],
- ['Hawaiana',60500,'Salsa pomodoro, mozzarella, porchetta y piña calada.','pz-hawaiana'],
- ['Vegetariana',58500,'Salsa pomodoro, pimentón, cebolla roja, berenjena encurtida, champiñones y albahaca. Versión vegana sin mozzarella.','pz-vegetariana','Veg'],
- ['Delizia',63000,'Base Margherita, porchetta, champiñones y puntos de mermelada de pimentón.','pz-delizia'],
- ['Green and Bacon',65000,'Base de pesto, mozzarella, champiñones, tocineta crocante y burrata, con ralladura de limón y reducción de balsámico.','pz-green-bacon'],
- ['Cuatro carnes',65000,'Base Margherita, salami, jamón cocido, salchicha italiana y porchetta.','pz-cuatro-carnes'],
-]},
-{ id:'cortes', grupo:'Rooftop', rooftop:true, titulo:'Cortes y platos fuertes', nota:'Los cortes vienen con ensalada de la casa (mézclum, tomate uvalina, cebolla encurtida y vinagreta) y una guarnición a elección: puré de papa, vegetales salteados, papa en cascos, balines de papa criolla o papa francesa.', items:[
- ['Rib Eye',76900,''],
- ['New York',61900,''],
- ['Solomito de res',59900,''],
- ['Salmón',79000,'Sobre una cama de mézclum y tomate uvalina, cubierto con criolla de mango.'],
- /* ['Cañón de cerdo en salsa cremosa', PRECIO, 'Sobre puré de papa, con salsa de crema y vino tinto y ensalada de la casa.'], */
 ]},
 
 /* ---------- BEBIDAS ---------- */

@@ -3,420 +3,85 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Carta · Alimor Café Resto Bar</title>
-<meta name="description" content="Carta de Alimor Café Resto Bar (Sabaneta): brunch, desayunos, entradas, pizzas, pastas, carnes, bebidas, coctelería y postres. Incluye las pizzas y cortes exclusivos de Alimor Rooftop, Mall La Doctora.">
-<meta name="theme-color" content="#363E4A">
-<meta property="og:title" content="Carta · Alimor Café Resto Bar">
-<meta property="og:description" content="Brunch, cocina, bebidas y postres. Pizzas de horno y cortes exclusivos de Alimor Rooftop.">
+<title>Carta · Alimor</title>
+<meta name="description" content="Bienvenido a Alimor. Elige tu sede para ver la carta: Alimor Café Resto Bar o Alimor Rooftop (Mall La Doctora), Sabaneta.">
+<meta name="theme-color" content="#161A20">
+<meta property="og:title" content="Carta · Alimor">
+<meta property="og:description" content="Elige tu sede: Café Resto Bar o Rooftop, Mall La Doctora. Sabaneta.">
 <meta property="og:image" content="https://mercadeocafealimor-bit.github.io/brochure-digital/carta/img/og.jpg">
 <meta property="og:url" content="https://mercadeocafealimor-bit.github.io/brochure-digital/carta/">
 <link rel="icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playball&family=Poppins:wght@400;500;600&family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,600;0,6..12,700;1,6..12,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playball&family=Poppins:wght@400;500;600&family=Nunito+Sans:ital,opsz,wght@0,6..12,400;1,6..12,400&display=swap" rel="stylesheet">
 <style>
-:root{
-  /* Manual AliMor: azul #495463, café #5B4C3F; secundarios #8497AC, #C8C8C8, #A98A7B */
-  --petrol:#495463;--petrol-d:#363E4A;--petrol-t:#495463;--brown:#5B4C3F;
-  --terra:#A98A7B;--terra-d:#7E6253;--peach:#D9C2B6;--sky:#8497AC;--grey:#C8C8C8;
-  --cream:#F6EDE6;--paper:#FBF6F1;--sand:#EADDD2;--line:#E2D3C7;--ink:#2F3B45;--muted:#6E6258;
-  --cream-t:#EBDCD0;
-}
+/* Manual AliMor: azul #495463, café #5B4C3F; secundarios #8497AC, #C8C8C8, #A98A7B */
+:root{--night:#161A20;--azul:#495463;--brown:#5B4C3F;--terra:#A98A7B;--peach:#D9C2B6;--cream:#F6EDE6;--cream-t:#EBDCD0}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;background:var(--paper)}
-body{font-family:'Nunito Sans',system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.45;overflow-x:hidden}
-img{display:block;max-width:100%}
-a{color:inherit}
-.wrap{max-width:720px;margin:0 auto;padding:0 18px}
-
-/* ---------- portada ---------- */
-.hero{position:relative;min-height:min(92vh,760px);display:flex;flex-direction:column;justify-content:flex-end;color:var(--cream-t);overflow:hidden;background:var(--petrol-d);z-index:1}
-.hero .bg{position:absolute;inset:0;background:url(img/hero.webp) center 35%/cover}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(54,62,74,.55) 0%,rgba(54,62,74,.15) 30%,rgba(54,62,74,.7) 62%,#363E4A 100%)}
-.hero .in{position:relative;z-index:1;text-align:center;padding:0 22px 54px}
-.hero .logo{width:min(40vw,170px);margin:0 auto 18px;filter:drop-shadow(0 4px 18px rgba(0,0,0,.35))}
-.hero h1{font-family:'Playball',cursive;font-weight:400;font-size:clamp(52px,14vw,84px);line-height:.95;color:var(--cream)}
-.hero .tag{font-family:'Poppins';text-transform:uppercase;letter-spacing:.34em;font-size:11.5px;margin-top:14px;opacity:.85}
-.hero .lema{font-style:italic;color:var(--peach);margin-top:10px;font-size:15px}
-
-/* ---------- sedes ---------- */
-.sedes{position:relative;z-index:1;background:var(--petrol-d);color:var(--cream-t);padding:0 0 30px}
-.sedes .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.sede{border:1px solid rgba(217,194,182,.35);border-radius:18px;padding:14px 14px 13px;background:rgba(255,255,255,.04)}
-.sede b{display:block;font-family:'Poppins';font-weight:600;font-size:14px;color:var(--cream)}
-.sede span{display:block;font-size:12.5px;opacity:.8;margin-top:2px}
-.sede.rt{border-color:var(--terra);background:linear-gradient(160deg,rgba(169,138,123,.24),rgba(169,138,123,.06))}
-.sede.rt b{color:var(--peach)}
-.sedes p.ex{font-size:13px;opacity:.85;margin-top:14px;text-align:center}
-.badge{display:inline-flex;align-items:center;gap:5px;font-family:'Poppins';font-weight:500;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;padding:4px 9px 3px;border-radius:99px;background:var(--terra-d);color:#fff;white-space:nowrap;vertical-align:middle}
-.badge svg{width:11px;height:11px}
-.badge.soft{background:transparent;border:1px solid currentColor;color:var(--terra-d)}
-
-/* ---------- navegación ---------- */
-nav{position:sticky;top:0;z-index:20;background:rgba(251,246,241,.92);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line)}
-nav .bar{display:flex;gap:8px;align-items:center;max-width:720px;margin:0 auto;padding:10px 0 10px 18px}
-.chips{display:flex;gap:7px;overflow-x:auto;scrollbar-width:none;padding-right:18px;scroll-behavior:smooth;flex:1}
-.chips::-webkit-scrollbar{display:none}
-.chip{flex:none;font-family:'Poppins';font-size:13px;font-weight:500;padding:7px 13px;border-radius:99px;border:1px solid var(--line);background:#fff;color:var(--petrol-t);text-decoration:none;white-space:nowrap;transition:.2s}
-.chip.rt{border-color:var(--terra);color:var(--terra-d)}
-.chip.on{background:var(--petrol);border-color:var(--petrol);color:var(--cream)}
-.chip.rt.on{background:var(--terra-d);border-color:var(--terra-d);color:#fff}
-.sbtn{flex:none;width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:#fff;display:grid;place-items:center;color:var(--petrol);cursor:pointer}
-.search{display:none;max-width:720px;margin:0 auto;padding:0 18px 10px}
-.search.open{display:block}
-.search input{width:100%;font:inherit;font-size:16px;padding:11px 16px;border-radius:14px;border:1px solid var(--line);background:#fff;color:var(--ink);outline:none}
-.search input:focus{border-color:var(--terra)}
-.nores{display:none;text-align:center;color:var(--muted);padding:40px 0}
-
-/* ---------- secciones ---------- */
-section{padding:46px 0 8px;scroll-margin-top:66px}
-.grp{font-family:'Poppins';text-transform:uppercase;letter-spacing:.26em;font-size:11px;color:var(--terra-d);font-weight:500}
-.sh{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap}
-h2{font-family:'Playball',cursive;font-weight:400;font-size:clamp(38px,10vw,48px);line-height:1.05;color:var(--petrol)}
-h3.sub{font-family:'Poppins';font-weight:600;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--terra-d);margin:18px 0 2px}
-.brush{display:block;width:120px;height:10px;margin:6px 0 12px}
-.nota{font-size:14px;color:var(--muted);font-style:italic;margin-bottom:8px;max-width:560px}
-.list{display:flex;flex-direction:column}
-.it{display:flex;gap:14px;padding:15px 0;border-bottom:1px dashed var(--line);align-items:flex-start}
-.it:last-child{border-bottom:0}
-
-/* galerías de platos: composición distinta por sección (carrusel, dúo, destacada) */
-.gal{--ring:var(--paper);margin:12px 0 20px;position:relative}
-.gal .ph{margin:0;position:relative;cursor:zoom-in;-webkit-tap-highlight-color:transparent}
-.gal .fr{position:relative;overflow:hidden;border-radius:22px 22px 22px 6px;background:var(--sand);box-shadow:0 16px 30px -20px rgba(54,62,74,.75)}
-.gal .fr img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
-.gal .ph:hover .fr img{transform:scale(1.045)}
-.gal .fr::after{content:"";position:absolute;right:10px;top:10px;width:28px;height:28px;border-radius:50%;background:rgba(251,246,241,.82) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23495463' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5'/%3E%3C/svg%3E") center/14px no-repeat;opacity:.9}
-.gal figcaption{display:flex;align-items:baseline;gap:8px;padding:10px 2px 0;font-family:'Poppins'}
-.gal figcaption small{font-size:10px;letter-spacing:.16em;color:var(--terra-d);font-weight:500}
-.gal figcaption b{flex:1;min-width:0;font-weight:600;font-size:13.5px;line-height:1.25;color:var(--petrol)}
-.gal figcaption em{font-style:normal;font-weight:500;font-size:13px;color:var(--brown);white-space:nowrap}
-.rooftop .gal{--ring:#3D4654}
-.rooftop .gal figcaption b{color:var(--cream)}
-.rooftop .gal figcaption em,.rooftop .gal figcaption small{color:var(--peach)}
-.rooftop .gal .fr{background:#2F3640;box-shadow:0 18px 34px -18px rgba(0,0,0,.7)}
-
-/* 1 · carrusel deslizable */
-.gal.car .track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -18px;padding:2px 18px 6px;scroll-padding-inline:18px;scrollbar-width:none;overscroll-behavior-x:contain}
-.gal.car .track::-webkit-scrollbar{display:none}
-.gal.car .ph{flex:0 0 72%;scroll-snap-align:start}
-.gal.car .fr{aspect-ratio:4/5}
-.gal.car .ctl{display:flex;align-items:center;gap:12px;margin-top:12px}
-.gal.car .cnt{font-family:'Poppins';font-size:12px;letter-spacing:.08em;color:var(--muted);min-width:52px}
-.gal.car .cnt b{color:var(--petrol);font-weight:600}
-.gal.car .bar{flex:1;height:2px;background:var(--line);border-radius:2px;overflow:hidden}
-.gal.car .bar i{display:block;height:100%;width:25%;background:var(--terra-d);border-radius:2px;transition:width .35s,margin .35s}
-.gal.car button{flex:none;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--petrol);display:grid;place-items:center;cursor:pointer;transition:opacity .2s}
-.gal.car button:disabled{opacity:.35;cursor:default}
-.rooftop .gal.car .cnt{color:var(--cream-t)}.rooftop .gal.car .cnt b{color:var(--cream)}
-.rooftop .gal.car .bar{background:rgba(217,194,182,.25)}.rooftop .gal.car .bar i{background:var(--peach)}
-.rooftop .gal.car button{background:transparent;border-color:rgba(217,194,182,.45);color:var(--cream)}
-
-/* 2 · dúo escalonado: una grande y otra que se monta encima */
-.gal.duo{display:flex;align-items:flex-start;max-width:600px}
-.gal.duo .ph:first-child{width:60%}
-.gal.duo .ph:first-child .fr{aspect-ratio:4/5}
-.gal.duo .ph:first-child figcaption{padding-right:12%}
-.gal.duo .ph:last-child{width:46%;margin-left:-6%;margin-top:118px;z-index:1}
-.gal.duo .ph:last-child .fr{aspect-ratio:1;border-radius:22px 22px 6px 22px;box-shadow:0 0 0 6px var(--ring),0 22px 34px -18px rgba(54,62,74,.8)}
-.gal.duo.inv{flex-direction:row-reverse;margin-left:auto}
-.gal.duo.inv .ph:first-child figcaption{padding:10px 2px 0 12%}
-.gal.duo.inv .ph:last-child{margin-left:0;margin-right:-6%}
-.gal.duo.inv .ph:first-child .fr{border-radius:22px 22px 6px 22px}
-.gal.duo.inv .ph:last-child .fr{border-radius:22px 22px 22px 6px}
-
-/* 3 · destacada: foto protagonista con pie y acompañantes asimétricas */
-.gal.dest .lead .fr{aspect-ratio:4/3;border-radius:26px 26px 26px 8px}
-.gal.dest .lead figcaption{align-items:center;gap:12px;padding:12px 2px 12px;border-bottom:1px solid var(--line)}
-.gal.dest .lead figcaption b{font-family:'Playball',cursive;font-weight:400;font-size:28px;line-height:1.1}
-.gal.dest .lead figcaption em{font-size:15px;font-weight:600}
-.rooftop .gal.dest .lead figcaption{border-color:rgba(217,194,182,.25)}
-.gal.dest .rest{display:flex;gap:14px;margin-top:18px;align-items:flex-start}
-.gal.dest .rest .ph:nth-child(1){width:54%}
-.gal.dest .rest .ph:nth-child(1) .fr{aspect-ratio:1}
-.gal.dest .rest .ph:nth-child(2){width:calc(46% - 14px);margin-top:42px}
-.gal.dest .rest .ph:nth-child(2) .fr{aspect-ratio:3/4;border-radius:22px 22px 6px 22px}
-.gal.dest.inv .rest{flex-direction:row-reverse}
-/* destacada con una sola acompañante: se monta sobre la esquina de la principal */
-.gal.dest.one{--rw:40%;padding-bottom:max(0px,calc(var(--rw) - 98px))}
-.gal.dest.one .lead figcaption{padding-right:calc(var(--rw) + 8px);border-bottom:0}
-.gal.dest.one .rest{position:absolute;right:0;top:0;margin-top:calc(75% - 70px);width:var(--rw);display:block}
-.gal.dest.one .rest .ph{width:100%;margin:0}
-.gal.dest.one .rest .fr{aspect-ratio:1;border-radius:50%;box-shadow:0 0 0 6px var(--ring),0 22px 34px -18px rgba(54,62,74,.8)}
-.gal.dest.one .rest figcaption{justify-content:center;text-align:center;flex-wrap:wrap;gap:2px 8px}
-.gal.dest.one .rest figcaption b{flex:0 0 100%;font-size:13px}
-.gal.dest.one .lead figcaption{flex-wrap:wrap;align-items:baseline;gap:4px 12px}
-.gal.dest.one .lead figcaption b{flex:0 0 100%}
-.gal.dest.one .fr::after,.gal.duo .ph:last-child .fr::after{display:none}
-/* destacada con tres acompañantes: tira deslizable */
-.gal.dest .rest.strip{overflow-x:auto;scroll-snap-type:x mandatory;margin:18px -18px 0;padding:0 18px 4px;scroll-padding-inline:18px;scrollbar-width:none;gap:12px}
-.gal.dest .rest.strip::-webkit-scrollbar{display:none}
-.gal.dest .rest.strip .ph{flex:0 0 42%;width:auto;margin:0;scroll-snap-align:start}
-.gal.dest .rest.strip .ph:nth-child(2){margin-top:26px}
-.gal.dest .rest.strip .ph .fr{aspect-ratio:1;border-radius:20px 20px 20px 6px}
-.gal.dest .rest.strip .ph:nth-child(2) .fr{aspect-ratio:1;border-radius:20px 20px 6px 20px}
-.gal.dest .rest figcaption,.gal.duo figcaption{flex-wrap:wrap;gap:2px 8px}
-.gal.dest .rest figcaption b,.gal.duo figcaption b{flex-basis:100%;font-size:13.5px}
-.gal.duo.inv .ph:first-child figcaption,.gal.duo:not(.inv) .ph:last-child figcaption{justify-content:flex-end;text-align:right}
-.gal.dest .rest .fr::after{display:none}
-.searching .gal{display:none}
-
-/* paisaje de montañas: el mismo tratamiento en hojas claras y en la zona azul
-   (fijo abajo de la pantalla, fundido hacia arriba, muy suave) */
-.paisaje{position:fixed;left:0;right:0;bottom:0;height:46vh;z-index:0;pointer-events:none;background:url(img/montanas.webp) center bottom/cover;opacity:.16;
-  -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 55%);mask-image:linear-gradient(180deg,transparent 0,#000 55%)}
-main,.nores{position:relative;z-index:1}
-.it .tx{flex:1;min-width:0}
-.row{display:flex;align-items:baseline;gap:8px}
-.nm{font-family:'Poppins';font-weight:600;font-size:15.5px;color:var(--petrol);line-height:1.25}
-.dots{flex:1;border-bottom:1.5px dotted var(--grey);transform:translateY(-4px);min-width:12px}
-.pr{font-family:'Poppins';font-weight:600;font-size:15px;color:var(--brown);white-space:nowrap}
-.ds{font-size:13.8px;color:var(--muted);margin-top:4px}
-.veg{font-size:10px;font-family:'Poppins';font-weight:600;color:#6B7F4E;border:1px solid #9FB07F;border-radius:99px;padding:1px 6px;margin-left:6px;vertical-align:2px}
-
-/* ---------- zona rooftop ---------- */
-.rooftop{position:relative;background:linear-gradient(180deg,#495463 0,#3F4856 40%,#363E4A 100%);color:var(--cream-t);margin-top:40px;padding-bottom:64px;overflow:hidden;clip-path:inset(0)}
-.rooftop>.wrap{position:relative;z-index:1}
-.paisaje.az{opacity:.18}
-.rooftop .rama{position:absolute;width:210px;opacity:.5;pointer-events:none}
-.rooftop .rama.l{left:-60px;top:20px;transform:rotate(200deg) scaleX(-1)}
-.rooftop .rama.r{right:-60px;top:520px;transform:rotate(150deg)}
-.rt-head{position:relative;text-align:center;padding:56px 0 6px}
-.rt-head .lg{width:min(46vw,200px);margin:0 auto}
-.rt-head .k{font-family:'Poppins';text-transform:uppercase;letter-spacing:.3em;font-size:11.5px;color:var(--peach);margin-top:16px}
-.rt-head h2{color:var(--cream);margin-top:4px}
-.rt-head p{font-size:14.5px;opacity:.85;max-width:480px;margin:8px auto 0}
-.rt-photo{margin:24px 0 0;border-radius:26px 26px 26px 8px;overflow:hidden;aspect-ratio:4/3;box-shadow:0 20px 40px -20px rgba(0,0,0,.6)}
-.rt-photo img{width:100%;height:100%;object-fit:cover}
-.rooftop section{position:relative}
-.rooftop h2{color:var(--cream)}
-.rooftop .grp{color:var(--peach)}
-.rooftop .nota{color:var(--cream-t);opacity:.75}
-.rooftop h3.sub{color:var(--peach)}
-.rooftop .it{border-color:rgba(217,194,182,.22)}
-.rooftop .nm{color:var(--cream)}
-.rooftop .pr{color:var(--peach)}
-.rooftop .ds{color:var(--cream-t);opacity:.75}
-.rooftop .dots{border-color:rgba(217,194,182,.35)}
-.rt-note{position:relative;margin-top:26px;text-align:center;font-size:13.5px;color:var(--peach);font-style:italic}
-
-/* ---------- pie ---------- */
-footer{position:relative;z-index:1;background:var(--petrol-d);color:var(--cream-t);padding:46px 0 40px;margin-top:50px;text-align:center}
-footer .logo{width:120px;margin:0 auto 14px}
-footer .cta{font-family:'Playball',cursive;font-size:34px;color:var(--peach);line-height:1.1}
-.contact{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:20px 0 8px}
-.btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-family:'Poppins';font-weight:500;font-size:14px;padding:11px 18px;border-radius:99px;border:1px solid rgba(217,194,182,.45);color:var(--cream)}
-.btn.main{background:var(--terra-d);border-color:var(--terra-d);color:#fff}
-.addr{font-size:13.5px;opacity:.8;margin-top:14px;line-height:1.6}
-details{text-align:left;border-top:1px solid rgba(217,194,182,.2);margin-top:12px;padding:14px 2px 0}
-details:first-of-type{margin-top:28px}
-summary{cursor:pointer;font-family:'Poppins';font-weight:500;font-size:14.5px;color:var(--cream);list-style:none;display:flex;justify-content:space-between;align-items:center}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";color:var(--peach);font-size:20px;line-height:1}
-details[open] summary::after{content:"–"}
-details .c{font-size:13.6px;opacity:.85;padding:10px 0 4px}
-details .c p{margin-bottom:8px}
-details .c ul{padding-left:18px;margin-bottom:8px}
-.legal{font-size:12px;opacity:.55;margin-top:26px}
-
-/* ---------- visor de fotos ---------- */
-.lb{position:fixed;inset:0;z-index:50;background:rgba(18,30,40,.92);display:none;align-items:center;justify-content:center;flex-direction:column;padding:24px;cursor:zoom-out}
-.lb.open{display:flex}
-.lb img{max-width:min(92vw,620px);max-height:76vh;border-radius:22px;box-shadow:0 30px 60px rgba(0,0,0,.5)}
-.lb .pr{font-family:'Poppins';font-weight:500;font-size:15px;color:var(--peach);margin-top:4px;letter-spacing:.04em}
-.lb .cap{font-family:'Playball',cursive;font-size:30px;color:var(--cream);margin-top:14px;text-align:center}
-
-/* animación suave */
-.rv{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
-.rv.in{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
-@media (min-width:640px){
-  .gal.car .track{margin:0;padding:2px 0 6px;scroll-padding-inline:0;gap:16px}
-  .gal.car .ph{flex-basis:calc((100% - 32px)/2.6)}
-  .gal.dest .lead .fr{aspect-ratio:16/10}
-  .gal.dest.one{--rw:34%}
-  .gal.dest.one .rest{margin-top:calc(62.5% - 90px)}
-  .gal.dest .rest.strip{margin:18px 0 0;padding:0 0 4px}
-  .gal.dest .rest.strip .ph{flex:1 1 0}
-  .gal.dest .rest{gap:18px}
-  .gal.duo{margin-top:16px}
-  .gal.duo.inv{margin-right:0}
-  .gal figcaption b{font-size:14px}
+html,body{height:100%;background:var(--night)}
+body{font-family:'Nunito Sans',system-ui,sans-serif;color:var(--cream-t);overflow-x:hidden;-webkit-text-size-adjust:100%}
+.stage{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:calc(40px + env(safe-area-inset-top)) 22px calc(28px + env(safe-area-inset-bottom));overflow:hidden}
+.stage video,.stage .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.stage .poster{background:url(img/bienvenida-poster.webp) center/cover}
+.stage::after{content:"";position:absolute;inset:0;z-index:1;background:
+  radial-gradient(ellipse at 50% 42%,rgba(22,26,32,.35) 0,rgba(22,26,32,.7) 62%,rgba(22,26,32,.92) 100%),
+  linear-gradient(180deg,rgba(22,26,32,.55) 0,rgba(22,26,32,.2) 30%,rgba(22,26,32,.6) 70%,#161A20 100%)}
+.in{position:relative;z-index:2;width:100%;max-width:440px;display:flex;flex-direction:column;align-items:center}
+.logo{width:min(42vw,170px);height:auto;filter:drop-shadow(0 6px 22px rgba(0,0,0,.45))}
+.k{font-family:'Poppins';text-transform:uppercase;letter-spacing:.36em;font-size:11px;color:var(--peach);margin-top:26px}
+h1{font-family:'Playball',cursive;font-weight:400;color:var(--cream);font-size:clamp(46px,13vw,68px);line-height:1;margin-top:22px;text-shadow:0 4px 24px rgba(0,0,0,.45)}
+.lema{font-style:italic;color:var(--peach);font-size:15.5px;margin-top:10px}
+.brush{display:block;width:120px;height:10px;margin:14px auto 0}
+.pick{font-family:'Poppins';font-size:13px;letter-spacing:.06em;color:var(--cream-t);opacity:.85;margin:34px 0 14px}
+.btns{display:flex;flex-direction:column;gap:12px;width:100%}
+.go{position:relative;display:flex;align-items:center;gap:14px;text-align:left;text-decoration:none;padding:16px 18px;border-radius:22px 22px 22px 6px;border:1px solid rgba(217,194,182,.4);background:rgba(22,26,32,.45);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:var(--cream);transition:transform .25s,background .25s,border-color .25s}
+.go:hover,.go:focus-visible{transform:translateY(-2px);border-color:var(--peach);background:rgba(22,26,32,.6);outline:none}
+.go.rt{border-radius:22px 22px 6px 22px;background:linear-gradient(150deg,rgba(169,138,123,.5),rgba(91,76,63,.45));border-color:rgba(217,194,182,.55)}
+.go .ic{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:rgba(246,237,230,.1);border:1px solid rgba(217,194,182,.35)}
+.go .ic svg{width:22px;height:22px;fill:none;stroke:var(--peach);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.go .tx{flex:1;min-width:0}
+.go b{display:block;font-family:'Poppins';font-weight:600;font-size:16.5px;line-height:1.2}
+.go span{display:block;font-size:13px;opacity:.8;margin-top:3px}
+.go .ar{flex:none;width:20px;height:20px;fill:none;stroke:var(--cream);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .25s}
+.go:hover .ar{transform:translateX(3px)}
+.foot{display:flex;gap:18px;justify-content:center;margin-top:30px;font-family:'Poppins';font-size:13px}
+.foot a{color:var(--cream-t);opacity:.8;text-decoration:none;display:inline-flex;align-items:center;gap:7px}
+.foot svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+@media (prefers-reduced-motion:no-preference){
+  .in>*{opacity:0;transform:translateY(18px);animation:up 1s cubic-bezier(.2,.7,.2,1) forwards}
+  .in>:nth-child(2){animation-delay:.15s}.in>:nth-child(3){animation-delay:.3s}.in>:nth-child(4){animation-delay:.4s}
+  .in>:nth-child(5){animation-delay:.5s}.in>:nth-child(6){animation-delay:.65s}.in>:nth-child(7){animation-delay:.8s}
+  @keyframes up{to{opacity:1;transform:none}}
 }
+@media (prefers-reduced-motion:reduce){.stage video{display:none}}
 </style>
 </head>
 <body>
-
-<header class="hero">
-  <div class="bg" role="img" aria-label="Pizzas de horno de Alimor"></div>
+<main class="stage">
+  <div class="poster" aria-hidden="true"></div>
+  <video autoplay muted loop playsinline preload="auto" poster="img/bienvenida-poster.webp" aria-hidden="true"><source src="img/bienvenida.mp4" type="video/mp4"></video>
   <div class="in">
     <img class="logo" src="img/logo-crema.webp" alt="Alimor">
-    <h1>Nuestra carta</h1>
-    <div class="tag">Café · Resto Bar · Rooftop</div>
-    <div class="lema">Un tributo al amor</div>
-  </div>
-</header>
-
-<div class="paisaje" aria-hidden="true"></div>
-<div class="sedes">
-  <div class="wrap">
-    <div class="grid">
-      <div class="sede"><b>Alimor Resto Bar</b><span>Calle 78C Sur #47G-10, Sabaneta</span></div>
-      <div class="sede rt"><b>Alimor Rooftop</b><span>Mall La Doctora, Sabaneta</span></div>
+    <h1>Bienvenidos</h1>
+    <p class="lema">Un tributo al amor</p>
+    <svg class="brush" viewBox="0 0 300 14" preserveAspectRatio="none" aria-hidden="true"><path d="M2 9 C40 5 90 4 150 5 C210 6 260 4 298 2 C262 8 210 10 150 10 C95 10 45 11 2 9Z" fill="#A98A7B"/></svg>
+    <p class="pick">¿En qué sede estás?</p>
+    <div class="btns">
+      <a class="go" href="resto-bar.html">
+        <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10h13v4a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6z"/><path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 3.5c-.8 1 .8 2 0 3M12 3.5c-.8 1 .8 2 0 3"/></svg></span>
+        <span class="tx"><b>Café Resto Bar</b><span>Calle 78C Sur #47G-10 · Sabaneta</span></span>
+        <svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+      </a>
+      <a class="go rt" href="../carta-rooftop/">
+        <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18"/><path d="M5 20V11l7-5 7 5v9"/><path d="M9 20v-5h6v5"/><path d="M7 4.5l1 1M17 4.5l-1 1M12 2.5V4"/></svg></span>
+        <span class="tx"><b>Rooftop</b><span>Mall La Doctora · Sabaneta</span></span>
+        <svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+      </a>
     </div>
-    <p class="ex">Los precios son de la sede Resto Bar. Lo marcado con <span class="badge">★ Solo Rooftop</span> es exclusivo de la sede Mall La Doctora.</p>
-  </div>
-</div>
-
-<nav aria-label="Secciones de la carta">
-  <div class="bar">
-    <div class="chips" id="chips"></div>
-    <button class="sbtn" id="sbtn" aria-label="Buscar en la carta"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></button>
-  </div>
-  <div class="search" id="search"><input id="q" type="search" placeholder="Busca un plato o bebida…" autocomplete="off"></div>
-</nav>
-
-<main id="menu"></main>
-<div class="wrap nores" id="nores">No encontramos ese plato. Prueba con otra palabra.</div>
-
-<footer>
-  <div class="wrap">
-    <img class="logo" src="img/logo-crema.webp" alt="Alimor">
-    <div class="cta">Te esperamos en casa</div>
-    <div class="contact">
-      <a class="btn main" href="https://wa.me/573203721283" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .9c-1-.4-2.4-1.8-2.8-2.8l.9-1-1-2z"/></svg>320 372 1283</a>
-      <a class="btn" href="https://www.instagram.com/cafealimor/" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@cafealimor</a>
+    <div class="foot">
+      <a href="https://wa.me/573203721283" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .9c-1-.4-2.4-1.8-2.8-2.8l.9-1-1-2z"/></svg>WhatsApp</a>
+      <a href="https://www.instagram.com/cafealimor/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>@cafealimor</a>
     </div>
-    <div class="addr">Resto Bar: Calle 78C Sur #47G-10, Sabaneta<br>Rooftop: Mall La Doctora, Sabaneta</div>
-
-    <details>
-      <summary>Política de coworking</summary>
-      <div class="c">
-        <p>Lunes a viernes de 8:00 a. m. a 4:00 p. m. y sábados de 8:00 a. m. a 2:00 p. m. Domingos y festivos no aplica coworking.</p>
-        <p>Se considera coworking toda permanencia prolongada con portátil, tablet u otros equipos para estudiar o trabajar.</p>
-        <ul>
-          <li>Consumo mínimo de $13.000 por hora y por persona, 100 % consumible.</li>
-          <li>Tiempo máximo de 3 horas; para más tiempo, valida disponibilidad con tu asesor de mesa.</li>
-          <li>Si no se alcanza el consumo mínimo, el valor restante se carga a la cuenta.</li>
-          <li>Usa audífonos, mantén tu espacio limpio y no ingreses alimentos ni bebidas externas.</li>
-        </ul>
-      </div>
-    </details>
-    <details>
-      <summary>Nuestra historia: Siempre Alimor</summary>
-      <div class="c">
-        <p>Alimor nace de una familia y de una finca cafetera del norte antioqueño, donde nuestro padre ha cultivado café durante décadas.</p>
-        <p>En 1985, lejos de casa, él le escribía cartas a nuestra madre y siempre las firmaba igual: “Siempre Alimor”, por Alirio Moreno. Hoy sus hijos llevamos ese nombre como un tributo al amor familiar y al amor por el café.</p>
-      </div>
-    </details>
-    <div class="legal">Precios en pesos colombianos. Pueden cambiar sin previo aviso.</div>
   </div>
-</footer>
-
-<div class="lb" id="lb"><img alt=""><div class="cap"></div><div class="pr"></div></div>
-
-<script src="data.js"></script>
-<script>
-(function(){
-const $=s=>document.querySelector(s);
-const money=v=>typeof v==='string'?v:'$'+v.toLocaleString('es-CO').replace(/,/g,'.');
-const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const brush=(c)=>`<svg class="brush" viewBox="0 0 300 14" preserveAspectRatio="none"><path d="M2 9 C40 5 90 4 150 5 C210 6 260 4 298 2 C262 8 210 10 150 10 C95 10 45 11 2 9Z" fill="${c}"/></svg>`;
-const star='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4 6.1 20.5l1.2-6.5L2.5 9.4l6.6-.9z"/></svg>';
-
-function item(x,rt){
-  const [n,p,d,img,tag]=x;
-  const t=tag==='Veg'?`<span class="veg"${rt?' style="color:#C9D6B0;border-color:#9FB07F"':''}>VEG</span>`:'';
-  return `<div class="it" data-s="${esc((n+' '+(d||'')).toLowerCase())}"><div class="tx"><div class="row"><span class="nm">${esc(n)}${t}</span><span class="dots"></span><span class="pr">${money(p)}</span></div>${d?`<div class="ds">${esc(d)}</div>`:''}</div></div>`;
-}
-/* composición de la galería por sección; si no está aquí se elige según cuántas fotos haya */
-const GAL={brunch:{t:'car'},desayunos:{t:'duo'},entradas:{t:'dest'},papas:{t:'duo',inv:1},panes:{t:'dest',lead:1},pastas:{t:'dest',inv:1},'pizzas-rooftop':{t:'dest'},'pizzas-autor':{t:'car'}};
-const arrow=d=>`<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${d?'M9 5l7 7-7 7':'M15 5l-7 7 7 7'}"/></svg>`;
-function fig([n,p,,img],i,cls){
-  return `<figure class="ph${cls?' '+cls:''}" data-img="img/${img}.webp" data-cap="${esc(n)}" data-pr="${esc(money(p))}"><div class="fr"><img loading="lazy" src="img/${img}.webp" alt="${esc(n)}"></div><figcaption>${i!=null?`<small>${String(i+1).padStart(2,'0')}</small>`:''}<b>${esc(n)}</b><em>${money(p)}</em></figcaption></figure>`;
-}
-function gallery(items,id){
-  let ph=items.filter(i=>i[3]);
-  if(!ph.length)return '';
-  const c=GAL[id]||{t:ph.length>=4?'car':ph.length===2?'duo':'dest'};
-  const t=(c.t==='duo'&&ph.length!==2)?'dest':c.t;
-  if(t==='car'){
-    return `<div class="gal car" data-n="${ph.length}"><div class="track">${ph.map((x,i)=>fig(x,i)).join('')}</div>
-      <div class="ctl"><span class="cnt"><b>01</b> / ${String(ph.length).padStart(2,'0')}</span><span class="bar"><i></i></span><button type="button" class="prev" aria-label="Foto anterior" disabled>${arrow(0)}</button><button type="button" class="next" aria-label="Foto siguiente">${arrow(1)}</button></div></div>`;
-  }
-  if(t==='duo')return `<div class="gal duo${c.inv?' inv':''}">${ph.map(x=>fig(x)).join('')}</div>`;
-  if(c.lead){ph=[ph[c.lead],...ph.filter((_,i)=>i!==c.lead)];}
-  const [lead,...rest]=ph;
-  const restCls=rest.length===1?' one':'';
-  return `<div class="gal dest${c.inv?' inv':''}${restCls}">${fig(lead,null,'lead')}${rest.length?`<div class="rest${rest.length>2?' strip':''}">${rest.map(x=>fig(x)).join('')}</div>`:''}</div>`;
-}
-function section(s){
-  const rt=!!s.rooftop;
-  const badge=rt?`<span class="badge">${star} Solo Rooftop</span>`:(s.sede?`<span class="badge soft">${s.sede}</span>`:'');
-  const body=`<div class="list">${s.items.map(i=>item(i,rt)).join('')}</div>`;
-  return `<section id="${s.id}" class="rv" data-sec>
-    <div class="grp">${rt?'Alimor Rooftop':s.grupo}</div>
-    <div class="sh"><h2>${s.titulo}</h2>${badge}</div>${brush(rt?'#D9C2B6':'#A98A7B')}
-    ${s.nota?`<p class="nota">${s.nota}</p>`:''}${gallery(s.items,s.id)}${s.sub?`<h3 class="sub">${s.sub}</h3>`:''}
-    ${body}</section>`;
-}
-
-const C=window.CARTA;
-let html='',inRt=false,chips='';
-C.forEach(s=>{
-  if(s.rooftop&&!inRt){
-    inRt=true;
-    html+=`</div><div class="rooftop" id="rooftop"><div class="paisaje az" aria-hidden="true"></div><img class="rama l" src="img/albahaca.webp" alt=""><img class="rama r" src="img/albahaca.webp" alt=""><div class="wrap">
-      <div class="rt-head rv"><img class="lg" src="img/logo-rooftop.webp" alt="Alimor Rooftop"><div class="k">Exclusivo de la nueva sede</div><h2>Solo en el Rooftop</h2>
-      <p>Pizzas de horno con masa madre y cortes a la parrilla que solo encuentras en Alimor Rooftop, Mall La Doctora. Las pizzas de la sede Resto Bar son otras.</p>
-      <div class="rt-photo"><img loading="lazy" src="img/rooftop-horno.webp" alt="Pizzas recién salidas del horno en Alimor Rooftop"></div></div>`;
-  }
-  if(!s.rooftop&&inRt){inRt=false;html+=`<p class="rt-note">Precios de Alimor Rooftop · Mall La Doctora</p></div></div><div class="wrap">`;}
-  html+=section(s);
-  chips+=`<a class="chip${s.rooftop?' rt':''}" href="#${s.id}" data-for="${s.id}">${s.rooftop?'★ ':''}${s.titulo}</a>`;
-});
-$('#menu').innerHTML='<div class="wrap">'+html+'</div>';
-$('#chips').innerHTML=chips;
-
-/* chip activo */
-const chipsEl=$('#chips');
-const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){
-  document.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on',c.dataset.for===e.target.id));
-  const on=chipsEl.querySelector('.chip.on'); if(on) chipsEl.scrollTo({left:on.offsetLeft-chipsEl.clientWidth/2+on.clientWidth/2,behavior:'smooth'});
-}})},{rootMargin:'-30% 0px -65% 0px'});
-document.querySelectorAll('[data-sec]').forEach(s=>io.observe(s));
-
-/* aparición suave */
-const rv=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rv.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
-document.querySelectorAll('.rv').forEach(e=>rv.observe(e));
-
-/* buscador */
-$('#sbtn').onclick=()=>{const s=$('#search');s.classList.toggle('open');if(s.classList.contains('open'))$('#q').focus();else{$('#q').value='';filter('')}};
-const norm=t=>t.normalize('NFD').replace(/[̀-ͯ]/g,'');
-function filter(q){q=norm(q.trim().toLowerCase());let any=false;document.body.classList.toggle('searching',!!q);
-  document.querySelectorAll('[data-sec]').forEach(sec=>{let n=0;sec.querySelectorAll('.it').forEach(it=>{const ok=!q||norm(it.dataset.s).includes(q);it.style.display=ok?'':'none';if(ok)n++});sec.style.display=n?'':'none';if(n)any=true;sec.classList.add('in')});
-  const rt=$('#rooftop');rt.style.display=[...rt.querySelectorAll('[data-sec]')].some(s=>s.style.display!=='none')?'':'none';
-  $('#nores').style.display=any?'none':'block';
-  if(q)window.scrollTo({top:$('nav').offsetTop,behavior:'auto'});
-}
-$('#q').addEventListener('input',e=>filter(e.target.value));
-
-/* carruseles */
-document.querySelectorAll('.gal.car').forEach(g=>{
-  const tr=g.querySelector('.track'),cards=[...tr.children],n=cards.length,cnt=g.querySelector('.cnt b'),bar=g.querySelector('.bar i'),pv=g.querySelector('.prev'),nx=g.querySelector('.next');
-  const step=()=>cards[1]?cards[1].offsetLeft-cards[0].offsetLeft:tr.clientWidth;
-  const upd=()=>{const max=tr.scrollWidth-tr.clientWidth;const i=max<=2?0:Math.round(tr.scrollLeft/step());const k=Math.min(n-1,tr.scrollLeft>=max-2?n-1:i);
-    cnt.textContent=String(k+1).padStart(2,'0');bar.style.width=(100/n)+'%';bar.style.marginLeft=(k*100/n)+'%';pv.disabled=tr.scrollLeft<=2;nx.disabled=tr.scrollLeft>=max-2;};
-  pv.onclick=()=>tr.scrollBy({left:-step(),behavior:'smooth'});
-  nx.onclick=()=>tr.scrollBy({left:step(),behavior:'smooth'});
-  tr.addEventListener('scroll',()=>requestAnimationFrame(upd),{passive:true});addEventListener('resize',upd);upd();
-});
-
-/* visor de fotos */
-const lb=$('#lb');
-document.addEventListener('click',e=>{const p=e.target.closest('.ph');if(!p)return;lb.querySelector('img').src=p.dataset.img;lb.querySelector('.cap').textContent=p.dataset.cap;lb.querySelector('.pr').textContent=p.dataset.pr||'';lb.classList.add('open')});
-lb.onclick=()=>lb.classList.remove('open');
-document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('open')});
-})();
-</script>
+</main>
 </body>
 </html>
