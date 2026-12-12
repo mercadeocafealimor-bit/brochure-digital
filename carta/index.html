@@ -79,20 +79,89 @@ h3.sub{font-family:'Poppins';font-weight:600;font-size:13px;letter-spacing:.14em
 .it{display:flex;gap:14px;padding:15px 0;border-bottom:1px dashed var(--line);align-items:flex-start}
 .it:last-child{border-bottom:0}
 
-/* galería de platos de cada sección (en vez de una foto por producto) */
-.gal{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin:8px 0 14px}
-.gal.n1{grid-template-columns:1fr}
-.gal.n3,.gal.n6{grid-template-columns:repeat(3,1fr)}
-.gal.n3 .ph:first-child,.gal.n6 .ph:first-child{grid-column:span 2;grid-row:span 2}
-.gal .ph{position:relative;aspect-ratio:1;border-radius:18px 18px 18px 6px;overflow:hidden;cursor:zoom-in;background:var(--sand);box-shadow:0 10px 22px -14px rgba(54,62,74,.6)}
-.gal.n1 .ph{aspect-ratio:16/10}
-.gal .ph img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
-.gal .ph:hover img{transform:scale(1.05)}
-.gal .ph span{position:absolute;left:0;right:0;bottom:0;padding:22px 10px 8px;font-family:'Poppins';font-weight:500;font-size:11.5px;line-height:1.2;color:#fff;background:linear-gradient(180deg,transparent,rgba(30,36,44,.75))}
-.gal.n3 .ph:first-child span,.gal.n6 .ph:first-child span{font-size:13px;padding:30px 12px 10px}
+/* galerías de platos: composición distinta por sección (carrusel, dúo, destacada) */
+.gal{--ring:var(--paper);margin:12px 0 20px;position:relative}
+.gal .ph{margin:0;position:relative;cursor:zoom-in;-webkit-tap-highlight-color:transparent}
+.gal .fr{position:relative;overflow:hidden;border-radius:22px 22px 22px 6px;background:var(--sand);box-shadow:0 16px 30px -20px rgba(54,62,74,.75)}
+.gal .fr img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.gal .ph:hover .fr img{transform:scale(1.045)}
+.gal .fr::after{content:"";position:absolute;right:10px;top:10px;width:28px;height:28px;border-radius:50%;background:rgba(251,246,241,.82) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23495463' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5'/%3E%3C/svg%3E") center/14px no-repeat;opacity:.9}
+.gal figcaption{display:flex;align-items:baseline;gap:8px;padding:10px 2px 0;font-family:'Poppins'}
+.gal figcaption small{font-size:10px;letter-spacing:.16em;color:var(--terra-d);font-weight:500}
+.gal figcaption b{flex:1;min-width:0;font-weight:600;font-size:13.5px;line-height:1.25;color:var(--petrol)}
+.gal figcaption em{font-style:normal;font-weight:500;font-size:13px;color:var(--brown);white-space:nowrap}
+.rooftop .gal{--ring:#3D4654}
+.rooftop .gal figcaption b{color:var(--cream)}
+.rooftop .gal figcaption em,.rooftop .gal figcaption small{color:var(--peach)}
+.rooftop .gal .fr{background:#2F3640;box-shadow:0 18px 34px -18px rgba(0,0,0,.7)}
+
+/* 1 · carrusel deslizable */
+.gal.car .track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -18px;padding:2px 18px 6px;scroll-padding-inline:18px;scrollbar-width:none;overscroll-behavior-x:contain}
+.gal.car .track::-webkit-scrollbar{display:none}
+.gal.car .ph{flex:0 0 72%;scroll-snap-align:start}
+.gal.car .fr{aspect-ratio:4/5}
+.gal.car .ctl{display:flex;align-items:center;gap:12px;margin-top:12px}
+.gal.car .cnt{font-family:'Poppins';font-size:12px;letter-spacing:.08em;color:var(--muted);min-width:52px}
+.gal.car .cnt b{color:var(--petrol);font-weight:600}
+.gal.car .bar{flex:1;height:2px;background:var(--line);border-radius:2px;overflow:hidden}
+.gal.car .bar i{display:block;height:100%;width:25%;background:var(--terra-d);border-radius:2px;transition:width .35s,margin .35s}
+.gal.car button{flex:none;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--petrol);display:grid;place-items:center;cursor:pointer;transition:opacity .2s}
+.gal.car button:disabled{opacity:.35;cursor:default}
+.rooftop .gal.car .cnt{color:var(--cream-t)}.rooftop .gal.car .cnt b{color:var(--cream)}
+.rooftop .gal.car .bar{background:rgba(217,194,182,.25)}.rooftop .gal.car .bar i{background:var(--peach)}
+.rooftop .gal.car button{background:transparent;border-color:rgba(217,194,182,.45);color:var(--cream)}
+
+/* 2 · dúo escalonado: una grande y otra que se monta encima */
+.gal.duo{display:flex;align-items:flex-start;max-width:600px}
+.gal.duo .ph:first-child{width:60%}
+.gal.duo .ph:first-child .fr{aspect-ratio:4/5}
+.gal.duo .ph:first-child figcaption{padding-right:12%}
+.gal.duo .ph:last-child{width:46%;margin-left:-6%;margin-top:118px;z-index:1}
+.gal.duo .ph:last-child .fr{aspect-ratio:1;border-radius:22px 22px 6px 22px;box-shadow:0 0 0 6px var(--ring),0 22px 34px -18px rgba(54,62,74,.8)}
+.gal.duo.inv{flex-direction:row-reverse;margin-left:auto}
+.gal.duo.inv .ph:first-child figcaption{padding:10px 2px 0 12%}
+.gal.duo.inv .ph:last-child{margin-left:0;margin-right:-6%}
+.gal.duo.inv .ph:first-child .fr{border-radius:22px 22px 6px 22px}
+.gal.duo.inv .ph:last-child .fr{border-radius:22px 22px 22px 6px}
+
+/* 3 · destacada: foto protagonista con pie y acompañantes asimétricas */
+.gal.dest .lead .fr{aspect-ratio:4/3;border-radius:26px 26px 26px 8px}
+.gal.dest .lead figcaption{align-items:center;gap:12px;padding:12px 2px 12px;border-bottom:1px solid var(--line)}
+.gal.dest .lead figcaption b{font-family:'Playball',cursive;font-weight:400;font-size:28px;line-height:1.1}
+.gal.dest .lead figcaption em{font-size:15px;font-weight:600}
+.rooftop .gal.dest .lead figcaption{border-color:rgba(217,194,182,.25)}
+.gal.dest .rest{display:flex;gap:14px;margin-top:18px;align-items:flex-start}
+.gal.dest .rest .ph:nth-child(1){width:54%}
+.gal.dest .rest .ph:nth-child(1) .fr{aspect-ratio:1}
+.gal.dest .rest .ph:nth-child(2){width:calc(46% - 14px);margin-top:42px}
+.gal.dest .rest .ph:nth-child(2) .fr{aspect-ratio:3/4;border-radius:22px 22px 6px 22px}
+.gal.dest.inv .rest{flex-direction:row-reverse}
+/* destacada con una sola acompañante: se monta sobre la esquina de la principal */
+.gal.dest.one{--rw:40%;padding-bottom:max(0px,calc(var(--rw) - 98px))}
+.gal.dest.one .lead figcaption{padding-right:calc(var(--rw) + 8px);border-bottom:0}
+.gal.dest.one .rest{position:absolute;right:0;top:0;margin-top:calc(75% - 70px);width:var(--rw);display:block}
+.gal.dest.one .rest .ph{width:100%;margin:0}
+.gal.dest.one .rest .fr{aspect-ratio:1;border-radius:50%;box-shadow:0 0 0 6px var(--ring),0 22px 34px -18px rgba(54,62,74,.8)}
+.gal.dest.one .rest figcaption{justify-content:center;text-align:center;flex-wrap:wrap;gap:2px 8px}
+.gal.dest.one .rest figcaption b{flex:0 0 100%;font-size:13px}
+.gal.dest.one .lead figcaption{flex-wrap:wrap;align-items:baseline;gap:4px 12px}
+.gal.dest.one .lead figcaption b{flex:0 0 100%}
+.gal.dest.one .fr::after,.gal.duo .ph:last-child .fr::after{display:none}
+/* destacada con tres acompañantes: tira deslizable */
+.gal.dest .rest.strip{overflow-x:auto;scroll-snap-type:x mandatory;margin:18px -18px 0;padding:0 18px 4px;scroll-padding-inline:18px;scrollbar-width:none;gap:12px}
+.gal.dest .rest.strip::-webkit-scrollbar{display:none}
+.gal.dest .rest.strip .ph{flex:0 0 42%;width:auto;margin:0;scroll-snap-align:start}
+.gal.dest .rest.strip .ph:nth-child(2){margin-top:26px}
+.gal.dest .rest.strip .ph .fr{aspect-ratio:1;border-radius:20px 20px 20px 6px}
+.gal.dest .rest.strip .ph:nth-child(2) .fr{aspect-ratio:1;border-radius:20px 20px 6px 20px}
+.gal.dest .rest figcaption,.gal.duo figcaption{flex-wrap:wrap;gap:2px 8px}
+.gal.dest .rest figcaption b,.gal.duo figcaption b{flex-basis:100%;font-size:13.5px}
+.gal.duo.inv .ph:first-child figcaption,.gal.duo:not(.inv) .ph:last-child figcaption{justify-content:flex-end;text-align:right}
+.gal.dest .rest .fr::after{display:none}
 .searching .gal{display:none}
 
-/* paisaje de la zona azul, sutil, también en las hojas claras */
+/* paisaje de montañas: el mismo tratamiento en hojas claras y en la zona azul
+   (fijo abajo de la pantalla, fundido hacia arriba, muy suave) */
 .paisaje{position:fixed;left:0;right:0;bottom:0;height:46vh;z-index:0;pointer-events:none;background:url(img/montanas.webp) center bottom/cover;opacity:.16;
   -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 55%);mask-image:linear-gradient(180deg,transparent 0,#000 55%)}
 main,.nores{position:relative;z-index:1}
@@ -105,9 +174,9 @@ main,.nores{position:relative;z-index:1}
 .veg{font-size:10px;font-family:'Poppins';font-weight:600;color:#6B7F4E;border:1px solid #9FB07F;border-radius:99px;padding:1px 6px;margin-left:6px;vertical-align:2px}
 
 /* ---------- zona rooftop ---------- */
-.rooftop{position:relative;background:linear-gradient(180deg,#495463 0,#3F4856 40%,#363E4A 100%);color:var(--cream-t);margin-top:40px;padding-bottom:230px;overflow:hidden}
-.rooftop::before{content:"";position:absolute;left:0;right:0;bottom:0;height:300px;background:url(img/montanas.webp) center bottom/cover;opacity:.9;
-  -webkit-mask-image:linear-gradient(180deg,transparent,#000 45%);mask-image:linear-gradient(180deg,transparent,#000 45%)}
+.rooftop{position:relative;background:linear-gradient(180deg,#495463 0,#3F4856 40%,#363E4A 100%);color:var(--cream-t);margin-top:40px;padding-bottom:64px;overflow:hidden;clip-path:inset(0)}
+.rooftop>.wrap{position:relative;z-index:1}
+.paisaje.az{opacity:.18}
 .rooftop .rama{position:absolute;width:210px;opacity:.5;pointer-events:none}
 .rooftop .rama.l{left:-60px;top:20px;transform:rotate(200deg) scaleX(-1)}
 .rooftop .rama.r{right:-60px;top:520px;transform:rotate(150deg)}
@@ -153,13 +222,26 @@ details .c ul{padding-left:18px;margin-bottom:8px}
 .lb{position:fixed;inset:0;z-index:50;background:rgba(18,30,40,.92);display:none;align-items:center;justify-content:center;flex-direction:column;padding:24px;cursor:zoom-out}
 .lb.open{display:flex}
 .lb img{max-width:min(92vw,620px);max-height:76vh;border-radius:22px;box-shadow:0 30px 60px rgba(0,0,0,.5)}
+.lb .pr{font-family:'Poppins';font-weight:500;font-size:15px;color:var(--peach);margin-top:4px;letter-spacing:.04em}
 .lb .cap{font-family:'Playball',cursive;font-size:30px;color:var(--cream);margin-top:14px;text-align:center}
 
 /* animación suave */
 .rv{opacity:0;transform:translateY(16px);transition:opacity .7s ease,transform .7s ease}
 .rv.in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
-@media (min-width:640px){.gal{gap:12px}.gal.n2{grid-template-columns:repeat(2,1fr)}.gal.n4{grid-template-columns:repeat(4,1fr)}.gal .ph span{font-size:12.5px}}
+@media (min-width:640px){
+  .gal.car .track{margin:0;padding:2px 0 6px;scroll-padding-inline:0;gap:16px}
+  .gal.car .ph{flex-basis:calc((100% - 32px)/2.6)}
+  .gal.dest .lead .fr{aspect-ratio:16/10}
+  .gal.dest.one{--rw:34%}
+  .gal.dest.one .rest{margin-top:calc(62.5% - 90px)}
+  .gal.dest .rest.strip{margin:18px 0 0;padding:0 0 4px}
+  .gal.dest .rest.strip .ph{flex:1 1 0}
+  .gal.dest .rest{gap:18px}
+  .gal.duo{margin-top:16px}
+  .gal.duo.inv{margin-right:0}
+  .gal figcaption b{font-size:14px}
+}
 </style>
 </head>
 <body>
@@ -230,7 +312,7 @@ details .c ul{padding-left:18px;margin-bottom:8px}
   </div>
 </footer>
 
-<div class="lb" id="lb"><img alt=""><div class="cap"></div></div>
+<div class="lb" id="lb"><img alt=""><div class="cap"></div><div class="pr"></div></div>
 
 <script src="data.js"></script>
 <script>
@@ -246,10 +328,26 @@ function item(x,rt){
   const t=tag==='Veg'?`<span class="veg"${rt?' style="color:#C9D6B0;border-color:#9FB07F"':''}>VEG</span>`:'';
   return `<div class="it" data-s="${esc((n+' '+(d||'')).toLowerCase())}"><div class="tx"><div class="row"><span class="nm">${esc(n)}${t}</span><span class="dots"></span><span class="pr">${money(p)}</span></div>${d?`<div class="ds">${esc(d)}</div>`:''}</div></div>`;
 }
-function gallery(items){
-  const ph=items.filter(i=>i[3]);
+/* composición de la galería por sección; si no está aquí se elige según cuántas fotos haya */
+const GAL={brunch:{t:'car'},desayunos:{t:'duo'},entradas:{t:'dest'},papas:{t:'duo',inv:1},panes:{t:'dest',lead:1},pastas:{t:'dest',inv:1},'pizzas-rooftop':{t:'dest'},'pizzas-autor':{t:'car'}};
+const arrow=d=>`<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${d?'M9 5l7 7-7 7':'M15 5l-7 7 7 7'}"/></svg>`;
+function fig([n,p,,img],i,cls){
+  return `<figure class="ph${cls?' '+cls:''}" data-img="img/${img}.webp" data-cap="${esc(n)}" data-pr="${esc(money(p))}"><div class="fr"><img loading="lazy" src="img/${img}.webp" alt="${esc(n)}"></div><figcaption>${i!=null?`<small>${String(i+1).padStart(2,'0')}</small>`:''}<b>${esc(n)}</b><em>${money(p)}</em></figcaption></figure>`;
+}
+function gallery(items,id){
+  let ph=items.filter(i=>i[3]);
   if(!ph.length)return '';
-  return `<div class="gal n${ph.length}">${ph.map(([n,,,img])=>`<div class="ph" data-img="img/${img}.webp" data-cap="${esc(n)}"><img loading="lazy" src="img/${img}.webp" alt="${esc(n)}"><span>${esc(n)}</span></div>`).join('')}</div>`;
+  const c=GAL[id]||{t:ph.length>=4?'car':ph.length===2?'duo':'dest'};
+  const t=(c.t==='duo'&&ph.length!==2)?'dest':c.t;
+  if(t==='car'){
+    return `<div class="gal car" data-n="${ph.length}"><div class="track">${ph.map((x,i)=>fig(x,i)).join('')}</div>
+      <div class="ctl"><span class="cnt"><b>01</b> / ${String(ph.length).padStart(2,'0')}</span><span class="bar"><i></i></span><button type="button" class="prev" aria-label="Foto anterior" disabled>${arrow(0)}</button><button type="button" class="next" aria-label="Foto siguiente">${arrow(1)}</button></div></div>`;
+  }
+  if(t==='duo')return `<div class="gal duo${c.inv?' inv':''}">${ph.map(x=>fig(x)).join('')}</div>`;
+  if(c.lead){ph=[ph[c.lead],...ph.filter((_,i)=>i!==c.lead)];}
+  const [lead,...rest]=ph;
+  const restCls=rest.length===1?' one':'';
+  return `<div class="gal dest${c.inv?' inv':''}${restCls}">${fig(lead,null,'lead')}${rest.length?`<div class="rest${rest.length>2?' strip':''}">${rest.map(x=>fig(x)).join('')}</div>`:''}</div>`;
 }
 function section(s){
   const rt=!!s.rooftop;
@@ -258,7 +356,7 @@ function section(s){
   return `<section id="${s.id}" class="rv" data-sec>
     <div class="grp">${rt?'Alimor Rooftop':s.grupo}</div>
     <div class="sh"><h2>${s.titulo}</h2>${badge}</div>${brush(rt?'#D9C2B6':'#A98A7B')}
-    ${s.nota?`<p class="nota">${s.nota}</p>`:''}${gallery(s.items)}${s.sub?`<h3 class="sub">${s.sub}</h3>`:''}
+    ${s.nota?`<p class="nota">${s.nota}</p>`:''}${gallery(s.items,s.id)}${s.sub?`<h3 class="sub">${s.sub}</h3>`:''}
     ${body}</section>`;
 }
 
@@ -267,7 +365,7 @@ let html='',inRt=false,chips='';
 C.forEach(s=>{
   if(s.rooftop&&!inRt){
     inRt=true;
-    html+=`</div><div class="rooftop" id="rooftop"><img class="rama l" src="img/albahaca.webp" alt=""><img class="rama r" src="img/albahaca.webp" alt=""><div class="wrap">
+    html+=`</div><div class="rooftop" id="rooftop"><div class="paisaje az" aria-hidden="true"></div><img class="rama l" src="img/albahaca.webp" alt=""><img class="rama r" src="img/albahaca.webp" alt=""><div class="wrap">
       <div class="rt-head rv"><img class="lg" src="img/logo-rooftop.webp" alt="Alimor Rooftop"><div class="k">Exclusivo de la nueva sede</div><h2>Solo en el Rooftop</h2>
       <p>Pizzas de horno con masa madre y cortes a la parrilla que solo encuentras en Alimor Rooftop, Mall La Doctora. Las pizzas de la sede Resto Bar son otras.</p>
       <div class="rt-photo"><img loading="lazy" src="img/rooftop-horno.webp" alt="Pizzas recién salidas del horno en Alimor Rooftop"></div></div>`;
@@ -302,9 +400,20 @@ function filter(q){q=norm(q.trim().toLowerCase());let any=false;document.body.cl
 }
 $('#q').addEventListener('input',e=>filter(e.target.value));
 
+/* carruseles */
+document.querySelectorAll('.gal.car').forEach(g=>{
+  const tr=g.querySelector('.track'),cards=[...tr.children],n=cards.length,cnt=g.querySelector('.cnt b'),bar=g.querySelector('.bar i'),pv=g.querySelector('.prev'),nx=g.querySelector('.next');
+  const step=()=>cards[1]?cards[1].offsetLeft-cards[0].offsetLeft:tr.clientWidth;
+  const upd=()=>{const max=tr.scrollWidth-tr.clientWidth;const i=max<=2?0:Math.round(tr.scrollLeft/step());const k=Math.min(n-1,tr.scrollLeft>=max-2?n-1:i);
+    cnt.textContent=String(k+1).padStart(2,'0');bar.style.width=(100/n)+'%';bar.style.marginLeft=(k*100/n)+'%';pv.disabled=tr.scrollLeft<=2;nx.disabled=tr.scrollLeft>=max-2;};
+  pv.onclick=()=>tr.scrollBy({left:-step(),behavior:'smooth'});
+  nx.onclick=()=>tr.scrollBy({left:step(),behavior:'smooth'});
+  tr.addEventListener('scroll',()=>requestAnimationFrame(upd),{passive:true});addEventListener('resize',upd);upd();
+});
+
 /* visor de fotos */
 const lb=$('#lb');
-document.addEventListener('click',e=>{const p=e.target.closest('.ph');if(!p)return;lb.querySelector('img').src=p.dataset.img;lb.querySelector('.cap').textContent=p.dataset.cap;lb.classList.add('open')});
+document.addEventListener('click',e=>{const p=e.target.closest('.ph');if(!p)return;lb.querySelector('img').src=p.dataset.img;lb.querySelector('.cap').textContent=p.dataset.cap;lb.querySelector('.pr').textContent=p.dataset.pr||'';lb.classList.add('open')});
 lb.onclick=()=>lb.classList.remove('open');
 document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('open')});
 })();
