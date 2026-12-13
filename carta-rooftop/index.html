@@ -96,6 +96,26 @@ h3.sub{font-family:'Poppins';font-weight:600;font-size:13px;letter-spacing:.14em
 .gal figcaption b{flex:1;min-width:0;font-weight:600;font-size:13.5px;line-height:1.25;color:var(--petrol)}
 .gal figcaption em{font-style:normal;font-weight:500;font-size:13px;color:var(--brown);white-space:nowrap}
 
+/* 0 · órbita: los platos giran en círculo y uno al azar sale al centro (foto con movimiento o video) */
+.gal.orb{margin:14px auto 24px;max-width:430px}
+.gal.orb .stage{position:relative;width:100%;aspect-ratio:1}
+.gal.orb .stage::before{content:"";position:absolute;inset:13%;border:1px dashed var(--line);border-radius:50%}
+.gal.orb .core{position:absolute;inset:0;display:grid;place-content:center;text-align:center;pointer-events:none;transition:opacity .5s}
+.gal.orb .core b{font-family:'Playball',cursive;font-weight:400;font-size:clamp(30px,9vw,40px);color:var(--petrol);line-height:1}
+.gal.orb .core small{font-family:'Poppins';font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--terra-d);margin-top:8px}
+.gal.orb.feat .core{opacity:0}
+.gal.orb .ob{position:absolute;left:0;top:0;width:var(--s,26%);aspect-ratio:1;border-radius:50%;overflow:hidden;border:0;padding:0;margin:0;background:var(--sand);cursor:pointer;transform-origin:50% 50%;will-change:transform;box-shadow:0 0 0 3px var(--paper),0 14px 26px -12px rgba(0,0,0,.85);transition:opacity .5s,box-shadow .5s;-webkit-tap-highlight-color:transparent}
+.gal.orb .ob img,.gal.orb .ob video{width:100%;height:100%;object-fit:cover;display:block}
+.gal.orb.feat .ob{opacity:.55}
+.gal.orb .ob.on{opacity:1;z-index:3;box-shadow:0 0 0 3px var(--terra-d),0 28px 46px -18px rgba(0,0,0,.95)}
+.gal.orb .ob.on img{animation:orbkb 7s ease-in-out infinite alternate}
+@keyframes orbkb{from{transform:scale(1.03)}to{transform:scale(1.16) translate(-3%,2%)}}
+.gal.orb .ocap{display:flex;align-items:baseline;justify-content:center;gap:10px;min-height:40px;margin-top:10px;font-family:'Poppins';text-align:center;transition:opacity .4s}
+.gal.orb .ocap small{font-size:10px;letter-spacing:.16em;color:var(--terra-d);font-weight:500}
+.gal.orb .ocap b{font-family:'Playball',cursive;font-weight:400;font-size:26px;line-height:1.1;color:var(--petrol)}
+.gal.orb .ocap em{font-style:normal;font-weight:600;font-size:14px;color:var(--brown);white-space:nowrap}
+.gal.orb .ocap.off{opacity:0}
+
 /* 1 · carrusel deslizable */
 .gal.car .track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -18px;padding:2px 18px 6px;scroll-padding-inline:18px;scrollbar-width:none;overscroll-behavior-x:contain}
 .gal.car .track::-webkit-scrollbar{display:none}
@@ -288,7 +308,10 @@ function item(x,rt){
   return `<div class="it" data-s="${esc((n+' '+(d||'')).toLowerCase())}"><div class="tx"><div class="row"><span class="nm">${esc(n)}${t}</span><span class="dots"></span><span class="pr">${money(p)}</span></div>${d?`<div class="ds">${esc(d)}</div>`:''}</div></div>`;
 }
 /* composición de la galería por sección; si no está aquí se elige según cuántas fotos haya */
-const GAL={desayunos:{t:'car'},entradas:{t:'dest'},papas:{t:'duo',inv:1},pastas:{t:'dest',inv:1},'pizzas-horno':{t:'dest'},'pizzas-autor':{t:'car'},calientes:{t:'duo'},frias:{t:'dest'},limonadas:{t:'dest'},cocteles:{t:'duo',inv:1},cervezas:{t:'duo'}};
+const GAL={desayunos:{t:'orb'},entradas:{t:'dest'},papas:{t:'duo',inv:1},pastas:{t:'dest',inv:1},'pizzas-horno':{t:'dest'},'pizzas-autor':{t:'car'},calientes:{t:'duo'},frias:{t:'dest'},limonadas:{t:'dest'},cocteles:{t:'duo',inv:1},cervezas:{t:'duo'}};
+/* video opcional por plato para la órbita: nombre de la foto → archivo en img/ (ej. 'des-margarita':'des-margarita.mp4') */
+const VID={};
+const titles=Object.fromEntries(window.CARTA.map(s=>[s.id,s.titulo]));
 const arrow=d=>`<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="${d?'M9 5l7 7-7 7':'M15 5l-7 7 7 7'}"/></svg>`;
 function fig([n,p,,img],i,cls){
   return `<figure class="ph${cls?' '+cls:''}" data-img="img/${img}.webp" data-cap="${esc(n)}" data-pr="${esc(money(p))}"><div class="fr"><img loading="lazy" src="img/${img}.webp" alt="${esc(n)}"></div><figcaption>${i!=null?`<small>${String(i+1).padStart(2,'0')}</small>`:''}<b>${esc(n)}</b><em>${money(p)}</em></figcaption></figure>`;
@@ -298,6 +321,9 @@ function gallery(items,id){
   if(!ph.length)return '';
   const c=GAL[id]||{t:ph.length>=4?'car':ph.length===2?'duo':'dest'};
   const t=(c.t==='duo'&&ph.length!==2)?'dest':c.t;
+  if(t==='orb'){
+    return `<div class="gal orb" data-n="${ph.length}"><div class="stage">${ph.map((x,i)=>`<button type="button" class="ob" data-i="${i}" data-img="img/${x[3]}.webp" data-vid="${VID[x[3]]||''}" data-cap="${esc(x[0])}" data-pr="${esc(money(x[1]))}" aria-label="${esc(x[0])}"><img loading="lazy" src="img/${x[3]}.webp" alt="${esc(x[0])}"></button>`).join('')}<div class="core"><b>${esc(titles[id]||'')}</b><small>${ph.length} platos · toca uno</small></div></div><div class="ocap off" aria-live="polite"><small></small><b></b><em></em></div></div>`;
+  }
   if(t==='car'){
     return `<div class="gal car" data-n="${ph.length}"><div class="track">${ph.map((x,i)=>fig(x,i)).join('')}</div>
       <div class="ctl"><span class="cnt"><b>01</b> / ${String(ph.length).padStart(2,'0')}</span><span class="bar"><i></i></span><button type="button" class="prev" aria-label="Foto anterior" disabled>${arrow(0)}</button><button type="button" class="next" aria-label="Foto siguiente">${arrow(1)}</button></div></div>`;
@@ -348,6 +374,46 @@ function filter(q){q=norm(q.trim().toLowerCase());let any=false;document.body.cl
   if(q)window.scrollTo({top:$('nav').offsetTop,behavior:'auto'});
 }
 $('#q').addEventListener('input',e=>filter(e.target.value));
+
+/* órbita de platos */
+document.querySelectorAll('.gal.orb').forEach(g=>{
+  const st=g.querySelector('.stage'),obs=[...st.querySelectorAll('.ob')],n=obs.length,cap=g.querySelector('.ocap');
+  const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+  let W=0,base=-Math.PI/2,last=performance.now(),cur=-1,p=0,phase='idle',t0=last,vis=true,prev=-1,timer=0;
+  const OUT=900,HOLD=3400,BACK=900,IDLE=1500,TURN=46000;
+  const size=()=>{W=st.clientWidth;};
+  function setCap(i){if(i<0){cap.classList.add('off');return}const o=obs[i];cap.querySelector('small').textContent=String(i+1).padStart(2,'0');cap.querySelector('b').textContent=o.dataset.cap;cap.querySelector('em').textContent=o.dataset.pr;cap.classList.remove('off');}
+  function media(o,on){const v=o.querySelector('video');
+    if(on&&o.dataset.vid&&!v){const el=document.createElement('video');el.src='img/'+o.dataset.vid;el.muted=true;el.loop=true;el.playsInline=true;el.setAttribute('playsinline','');el.autoplay=true;el.poster=o.dataset.img;o.querySelector('img').style.display='none';o.appendChild(el);el.play().catch(()=>{});}
+    if(!on&&v){v.remove();o.querySelector('img').style.display='';}}
+  function feature(i){if(cur>=0&&cur!==i){obs[cur].classList.remove('on');media(obs[cur],false);}
+    cur=i;obs[i].classList.add('on');g.classList.add('feat');setCap(i);media(obs[i],true);phase='out';t0=performance.now();if(still){p=1;phase='hold';}}
+  function release(){if(cur<0)return;phase='back';t0=performance.now();if(still){p=0;done();}}
+  function done(){obs[cur].classList.remove('on');media(obs[cur],false);prev=cur;cur=-1;g.classList.remove('feat');setCap(-1);phase='idle';t0=performance.now();}
+  function pick(){let i;do{i=Math.floor(Math.random()*n)}while(n>1&&i===prev);return i;}
+  function place(){const s=W*.26,R=W/2-s/2-W*.02,c=W/2,big=W*.6/s;
+    obs.forEach((o,i)=>{const a=base+i*2*Math.PI/n;let x=c+R*Math.cos(a),y=c+R*Math.sin(a),k=1;
+      if(i===cur){const e=ease(p);x+=(c-x)*e;y+=(c-y)*e;k=1+(big-1)*e;}
+      o.style.transform=`translate(${(x-s/2).toFixed(1)}px,${(y-s/2).toFixed(1)}px) scale(${k.toFixed(3)})`;});}
+  function frame(now){const dt=Math.min(64,now-last);last=now;
+    if(vis&&!document.hidden){
+      if(!still)base+=dt/TURN*2*Math.PI;
+      const e=now-t0;
+      if(phase==='idle'&&!still&&e>IDLE)feature(pick());
+      else if(phase==='out'){p=Math.min(1,e/OUT);if(p>=1){phase='hold';t0=now;}}
+      else if(phase==='hold'&&!still&&e>HOLD)release();
+      else if(phase==='back'){p=Math.max(0,1-e/BACK);if(p<=0)done();}
+      place();}
+    requestAnimationFrame(frame);}
+  obs.forEach((o,i)=>o.addEventListener('click',()=>{
+    if(i===cur&&phase==='hold'){const lb=document.getElementById('lb');lb.querySelector('img').src=o.dataset.img;lb.querySelector('.cap').textContent=o.dataset.cap;lb.querySelector('.pr').textContent=o.dataset.pr;lb.classList.add('open');return;}
+    if(cur>=0&&cur!==i){obs[cur].classList.remove('on');media(obs[cur],false);}
+    p=i===cur?p:0;feature(i);}));
+  new IntersectionObserver(es=>es.forEach(e=>{vis=e.isIntersecting;last=performance.now();}),{rootMargin:'80px'}).observe(g);
+  addEventListener('resize',()=>{size();place();});
+  size();place();requestAnimationFrame(frame);
+});
 
 /* carruseles */
 document.querySelectorAll('.gal.car').forEach(g=>{

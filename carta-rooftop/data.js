@@ -3,7 +3,6 @@
    img: nombre del archivo en img/ (sin .webp). Las fotos se muestran en la galería de su sección. */
 window.CARTA = [
 { id:'desayunos', grupo:'Mañanas', titulo:'Desayunos', items:[
- ['Desayuno Francés',32500,'Pan artesanal caramelizado con canela, miel y panela orgánica, fresas, arándanos, huevos revueltos, tocineta y queso crema.','des-portada'],
  ['Tostadas francesas',31500,'Pan artesanal caramelizado con canela, miel y panela orgánica, fresas, arándanos y queso crema. Tocineta caramelizada opcional +$4.000.','tostadas-francesas'],
  ['Crostini','Por confirmar',''],
  ['Waffle Mediterráneo',39500,'Waffle de yuca, huevos pochados, tomates deshidratados, aguacate, ajonjolí, queso crema y salsa mediterránea de yogur griego.','des-waffle-mediterraneo'],
