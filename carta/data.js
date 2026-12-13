@@ -10,7 +10,7 @@ window.CARTA = [
  ['Margarita',38000,'Dos tostadas de pan campo selladas en huevo, con mozzarella, jamón, tocineta caramelizada, aguacate y lechuga. Con papaya fresca.','des-margarita'],
  ['Cacerola napolitana',34500,'Huevos en salsa napolitana con parmesano, pan brioche y brotes frescos.'],
  ['Desayuno Francés',32500,'Pan artesanal caramelizado con canela, miel y panela orgánica, fresas, arándanos, huevos revueltos, tocineta y queso crema.','des-portada'],
- ['Tostadas francesas',31500,'Pan artesanal caramelizado con canela, miel y panela orgánica, fresas, arándanos y queso crema. Tocineta caramelizada opcional +$4.000.'],
+ ['Tostadas francesas',31500,'Pan artesanal caramelizado con canela, miel y panela orgánica, fresas, arándanos y queso crema. Tocineta caramelizada opcional +$4.000.','tostadas-francesas'],
 ]},
 { id:'desayunos', grupo:'Mañanas', titulo:'Desayunos', items:[
  ['Tipo montañero',38500,'Fríjoles caseros con arroz, chicharrón crocante, chorizo, huevo en cacerola, arepa, madurito, maicitos y aguacate. Hogao opcional.','des-montanero'],
@@ -54,7 +54,7 @@ window.CARTA = [
  ['Matrimonio',46000,'Pollo en julianas, bechamel, tomates secos, cebolla y queso derretido.'],
  ['Boloñesa',42500,'Carne molida de res en salsa napolitana, parmesano y albahaca. Con baguette.'],
  ['Al pesto',40000,'Pollo de 130 g en julianas, pesto, bechamel, parmesano y crema. Con baguette.','pasta-pesto'],
- ['Carbonara',40000,'Crema, parmesano, tocineta ahumada, maicitos y albahaca. Con baguette.'],
+ ['Carbonara',40000,'Crema, parmesano, tocineta ahumada, maicitos y albahaca. Con baguette.','pasta-carbonara'],
  ['Ensalada pasta Caesar',38500,'Penne, pollo de 130 g, mézclum, tomate uvalina, crotones, parmesano y salsa mediterránea.','ensalada'],
 ]},
 { id:'barril', grupo:'Cocina', titulo:'Carnes al barril', nota:'Con ensalada de mézclum, tomate uvalina, parmesano y reducción de balsámico. Guarnición a elección: papa criolla o papa casco.', items:[
