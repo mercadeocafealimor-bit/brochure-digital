@@ -11,7 +11,7 @@ window.CARTA = [
  ['Margarita',38000,'Dos tostadas de pan campo selladas en huevo, con mozzarella, jamón, tocineta caramelizada, aguacate y lechuga. Con papaya fresca.','des-margarita'],
 ]},
 { id:'entradas', grupo:'Cocina', titulo:'Entradas', items:[
- ['Entrada de nachos',35000,'Guacamole, queso crema, pico de gallo, fríjol caraota refrito con un toque de ají y queso derretido.'],
+ ['Entrada de nachos',35000,'Guacamole, queso crema, pico de gallo, fríjol caraota refrito con un toque de ají y queso derretido.','nachos'],
  ['Mini empanadas x 8',21500,'Con guacamole y hogao.','mini-empanadas'],
  ['Mini palitos de queso x 6',21500,'Fritos, con salsas de la casa.','palitos-queso'],
 ]},
