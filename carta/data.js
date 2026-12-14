@@ -2,21 +2,22 @@
    Precios de la sede Resto Bar tomados de eslacarta.com/alimor (actualizada 23 nov 2026).
    Solo sede Resto Bar. Alimor Rooftop tiene su propia carta en carta-rooftop/.
    img: nombre del archivo en img/ (sin extensión .webp). Las fotos ya no van pegadas a cada
-   producto: se muestran juntas en la galería de su sección (collage de platos). */
+   producto: se muestran juntas en la galería de su sección (collage de platos).
+   Si un renglón tiene varias fotos: [['foto','Nombre'],['foto','Nombre']]. */
 window.CARTA = [
 { id:'brunch', grupo:'Mañanas', titulo:'Brunch', nota:'Lunes a viernes de 8:00 a. m. a 11:00 a. m. Sábados, domingos y festivos hasta las 2:00 p. m.', items:[
  ['Waffle salado',39500,'Waffle de yuca, queso crema, tomates confitados, tocineta crujiente y huevos a elección (revueltos o fritos).','waffle-salado'],
  ['Waffle Mediterráneo',39500,'Waffle de yuca, huevos pochados, tomates deshidratados, aguacate, ajonjolí, queso crema y salsa mediterránea de yogur griego.','des-waffle-mediterraneo'],
  ['Margarita',38000,'Dos tostadas de pan campo selladas en huevo, con mozzarella, jamón, tocineta caramelizada, aguacate y lechuga. Con papaya fresca.','des-margarita'],
- ['Cacerola napolitana',34500,'Huevos en salsa napolitana con parmesano, pan brioche y brotes frescos.'],
+ ['Cacerola napolitana',34500,'Huevos en salsa napolitana con parmesano, pan brioche y brotes frescos.','des-cacerola'],
  ['Desayuno Francés',32500,'Pan artesanal caramelizado con canela, miel y panela orgánica, fresas, arándanos, huevos revueltos, tocineta y queso crema.','des-portada'],
  ['Tostadas francesas',31500,'Pan artesanal caramelizado con canela, miel y panela orgánica, fresas, arándanos y queso crema. Tocineta caramelizada opcional +$4.000.','tostadas-francesas'],
 ]},
 { id:'desayunos', grupo:'Mañanas', titulo:'Desayunos', items:[
  ['Tipo montañero',38500,'Fríjoles caseros con arroz, chicharrón crocante, chorizo, huevo en cacerola, arepa, madurito, maicitos y aguacate. Hogao opcional.','des-montanero'],
- ['Omelet al amor del día',32500,'Dos huevos con vegetales, tomate cherry, setas, zucchini, espinaca, jamón y mozzarella. Con fruta.'],
- ['Tipo americano',27500,'Huevos revueltos con queso, maicitos, hogao, salchicha, jamón o champiñones. Con croissant de mantequilla o arepa paisa con queso, y fruta.','bowl-huevo'],
- ['Bowl de frutas',24000,'Yogur griego, granola, fresas, manzana roja, arándanos y chía. Base de papaya o banano.'],
+ ['Omelet al amor del día',32500,'Dos huevos con vegetales, tomate cherry, setas, zucchini, espinaca, jamón y mozzarella. Con fruta.','des-omelet'],
+ ['Tipo americano',27500,'Huevos revueltos con queso, maicitos, hogao, salchicha, jamón o champiñones. Con croissant de mantequilla o arepa paisa con queso, y fruta.','des-americano'],
+ ['Bowl de frutas',24000,'Yogur griego, granola, fresas, manzana roja, arándanos y chía. Base de papaya o banano.','des-bowl-frutas'],
  ['Migao',22500,'Galletas, pan de queso, buñuelo y arepa, fundidos con queso y mantequilla.'],
 ]},
 { id:'entradas', grupo:'Cocina', titulo:'Entradas', items:[
@@ -24,7 +25,7 @@ window.CARTA = [
  ['Entrada de nachos',35000,'Guacamole, queso crema, pico de gallo, fríjol caraota refrito con un toque de ají y queso derretido.','nachos'],
  ['Mini empanadas x 8',21500,'Con guacamole y hogao.','mini-empanadas'],
  ['Mini palitos de queso x 6',21500,'Fritos, con salsas de la casa.','palitos-queso'],
- ['Entrada de patacón',21500,'Canastas de patacón con guacamole y hogao.'],
+ ['Entrada de patacón',21500,'Canastas de patacón con guacamole y hogao.','ent-patacon'],
 ]},
 { id:'papas', grupo:'Cocina', titulo:'Papas', items:[
  ['Papas pork',39500,'Papas a la francesa con queso y maíz tierno, bondiola desmechada en BBQ dulce, tomate, cilantro y aguacate.','papas-aguacate'],
@@ -41,11 +42,11 @@ window.CARTA = [
  ['Jamón y queso',37500,'Jamón y mozzarella, con lechuga, tomate y salsa de la casa.'],
 ]},
 { id:'pizzas', grupo:'Cocina', titulo:'Pizzas', nota:'Masa artesanal crujiente, base de 24 cm, salsa napolitana artesanal y 8 porciones.', items:[
- ['Pollo y champiñones',64000,'Pollo desmechado, champiñones y mozzarella derretida.'],
- ['Cretti',61500,'Mozzarella, jamón serrano, tomate cherry y maíz tierno.'],
- ['Jamón serrano',59500,'Mozzarella, jamón serrano y albahaca fresca.'],
+ ['Pollo y champiñones',64000,'Pollo desmechado, champiñones y mozzarella derretida.','rb-pizza-pollo-champinones'],
+ ['Cretti',61500,'Mozzarella, jamón serrano, tomate cherry y maíz tierno.','rb-pizza-cretti'],
+ ['Jamón serrano',59500,'Mozzarella, jamón serrano y albahaca fresca.','rb-pizza-jamon-serrano'],
  ['Vegetales Alimor',59500,'Mozzarella, maicitos, champiñones, tomate cherry, pimentón, cebolla de huevo, aguacate y albahaca.'],
- ['Hawaiana',56000,'Jamón, piña dulce y mozzarella.'],
+ ['Hawaiana',56000,'Jamón, piña dulce y mozzarella.','rb-pizza-hawaiana'],
  ['Arma tu pizza',62000,'Dos sabores de la carta, mitad y mitad.'],
 ]},
 { id:'pastas', grupo:'Cocina', titulo:'Pastas', nota:'Elige pasta larga o corta.', items:[
@@ -68,18 +69,18 @@ window.CARTA = [
 
 /* ---------- BEBIDAS ---------- */
 { id:'calientes', grupo:'Bebidas', titulo:'Bebidas calientes', nota:'Leche de almendras +$3.600 en latte, latte chai y capuchino.', items:[
- ['Filtrado para compartir (2 tazas)',18000,'V60, Chemex o prensa francesa.'],
+ ['Filtrado para compartir (2 tazas)',18000,'V60, Chemex o prensa francesa.','beb-filtrado'],
  ['Café irlandés',28500,'Café, whiskey y azúcar, con chantilly.'],
  ['Carajillo antioqueño',16000,'Café, canela y aguardiente, brandy o ron viejo de Caldas.'],
  ['Té chai',11000,'Té negro con canela, cardamomo, jengibre, clavo y pimienta.'],
  ['Latte chai',10500,'Espresso con especias chai, almendra laminada y chocolate.'],
  ['Campesino',10000,'Espresso, panela orgánica, canela y agua caliente.'],
  ['Chocolate en leche',10500,'Amargo o dulce, con leche deslactosada.'],
- ['Capuchino',9600,'Espresso con leche deslactosada espumada.'],
+ ['Capuchino',9600,'Espresso con leche deslactosada espumada.','beb-capuchino'],
  ['Chocolate en agua',9500,'Amargo o dulce.'],
  ['Milo caliente',9000,''],
  ['Latte',8900,'Espresso con leche deslactosada al vapor.'],
- ['Americano',8500,''],
+ ['Americano',8500,'','beb-americano'],
  ['Espresso doble',8000,'Con moneda de chocolate y vaso de agua.'],
 ]},
 { id:'infusiones', grupo:'Bebidas', titulo:'Bebidas funcionales', items:[
@@ -97,7 +98,7 @@ window.CARTA = [
  ['Cold brew Canada Dry',18000,'Mitad cold brew, mitad ginger ale. Con Buchanan\'s +$25.000 o Jägermeister +$23.000.'],
  ['Cold brew clásico',18000,'Sin azúcar. Con Buchanan\'s +$25.000 o Bacardí +$10.000.'],
  ['Strawberry matcha iced latte',18500,'Matcha, leche y base de frutos rojos y fresa.'],
- ['Café frappé',16500,'Espresso, leche deslactosada y chantilly.'],
+ ['Café frappé',16500,'Espresso, leche deslactosada y chantilly.','beb-frappe'],
  ['Piña colada sin alcohol',16000,'Crema de coco, piña y crema de leche.'],
  ['Ópera',14000,'Espresso, helado, crema de whisky y chantilly.'],
  ['Té chai frío',13500,''],
@@ -107,19 +108,19 @@ window.CARTA = [
 ]},
 { id:'limonadas', grupo:'Bebidas', titulo:'Limonadas y malteadas', items:[
  ['Limonada natural',9000,''],['Limonada de hierbabuena',11000,''],['Limonada de mango biche',14000,''],['Limonada de coco',14000,''],['Limonada de cereza',16000,''],['Limonada de café',18000,'Cold brew y limón fresco.'],['Limonada de vino tinto',24500,''],
- ['Malteadas',16000,'Vainilla, fresa, chocolate, Oreo o café.'],
+ ['Malteadas',16000,'Vainilla, fresa, chocolate, Oreo o café.','beb-malteada'],
 ]},
 { id:'sodas', grupo:'Bebidas', titulo:'Sodas y jugos', items:[
- ['Sodas artesanales',18000,'Soda Bretaña con flor de Jamaica, jengibre, lychees, sandía y pepino, frutos rojos o frutos amarillos.'],
+ ['Sodas artesanales',18000,'Soda Bretaña con flor de Jamaica, jengibre, lychees, sandía y pepino, frutos rojos o frutos amarillos.','beb-soda'],
  ['Jugo en leche',15000,'Pulpa 100 % natural, sin azúcar añadida. Mora, fresa, maracuyá, guanábana o mango.'],
  ['Jugo en agua',13000,'Mora, fresa, maracuyá, guanábana o mango.'],
  ['Batido verde',18000,'Piña, manzana, pepino, perejil, espinaca y jengibre.'],
  ['Batido saludable',14000,'Avena, banano y canela en agua.'],
- ['Extracto de naranja',11500,''],
+ ['Extracto de naranja',11500,'','beb-extracto-naranja'],
 ]},
 { id:'cocteles', grupo:'Bebidas', titulo:'Coctelería', items:[
  ['Espíritu de Mayahuel',66000,'Mezcal 400 Conejos, piña, limón, sparkling de tamarindo y agave, escarchado de tajín.'],
- ['Margarita Cuervo tradicional',56000,'Tequila, triple sec y limón, escarchado de sal y tajín.'],
+ ['Margarita Cuervo tradicional',56000,'Tequila, triple sec y limón, escarchado de sal y tajín.','coc-margarita'],
  ['Paloma tradicional',55000,'Tequila, sparkling de toronja, limón y agave.'],
  ['Gordon\'s Tonic',55000,'Ginebra, tónica Mil976 y naranja deshidratada.'],
  ['Mojito de Jäger',46000,''],
@@ -128,17 +129,17 @@ window.CARTA = [
  ['Piña colada',40000,''],
  ['Mojito Flor de Caña',39500,''],
  ['Raíces del trópico',38500,'Flor de Caña 7 años, licor de coco, mango y limón, con crusta de agave y panela.'],
- ['Mojito tradicional',37500,''],
+ ['Mojito tradicional',37500,'','coc-mojito'],
  ['Mimosa',35000,''],
  ['Promo cócteles clásicos',69500,'Dos cócteles: mojito tradicional, daiquirí o raíces del trópico.'],
 ]},
 { id:'cervezas', grupo:'Bebidas', titulo:'Cervezas y vinos', items:[
  ['Águila original o light',9500,''],['Club Colombia Dorada',12000,''],['Heineken',12500,''],['Corona',14500,''],['Stella Artois',14500,''],
  ['Presagio artesanal',16000,'Belgian Golden, Pale Ale, Ginger Ale, Porter o Scottish.'],['Tres Cordilleras Rosé',12000,''],
- ['Copa de sangría',36500,'Rosé o tinto.'],['Media jarra de sangría',72500,''],['Jarra de sangría Alimor',126500,''],
+ ['Copa de sangría',36500,'Rosé o tinto.','vin-sangria'],['Media jarra de sangría',72500,''],['Jarra de sangría Alimor',126500,''],
  ['Piba de vino',28500,'Santa Carolina Cabernet Sauvignon o Sauvignon Blanc.'],
- ['Santa Carolina Reservado (botella)',95000,'Cabernet Sauvignon, Carmenère o Chardonnay.'],
- ['Finca Las Moras (botella)',105000,'Malbec o Syrah Rosé.'],
+ ['Santa Carolina Reservado (botella)',95000,'Cabernet Sauvignon, Carmenère o Chardonnay.','vin-santa-carolina'],
+ ['Finca Las Moras (botella)',105000,'Malbec o Syrah Rosé.','vin-finca-las-moras'],
  ['JP Chenet espumoso 750 ml',110000,''],
  ['Ramón Bilbao Tempranillo (botella)',145000,''],
  ['Mironia Roble (botella)',150000,''],
@@ -147,16 +148,16 @@ window.CARTA = [
 /* ---------- PANADERÍA Y POSTRES ---------- */
 { id:'panaderia', grupo:'Dulce', titulo:'Panadería', items:[
  ['Pastel de queso',9000,''],['Palito de queso',9000,''],['Corbatín napolitano',9500,''],['Pastel arequipe y queso',9500,''],['Pastel de pollo',10000,''],['Pastel de bondiola',10000,''],['Palito de chocolate',11000,''],['Roll de guayaba y queso',11500,''],['Roll de espinaca y queso',11500,''],
- ['Croissant de mantequilla',10000,''],['Croissants rellenos',14000,'Queso, tres quesos, jamón y queso, pesto o almendras.'],
+ ['Croissant de mantequilla',10000,'','pan-croissant'],['Croissants rellenos',14000,'Queso, tres quesos, jamón y queso, pesto o almendras.','pan-croissant-relleno'],
 ]},
 { id:'tortas', grupo:'Dulce', titulo:'Cheesecakes y tortas', items:[
  ['Torta de almojábana y arequipe',15000,'Nueva.'],['Torta vasca clásica',18000,''],['Torta vasca sin azúcar y sin gluten',22000,''],
- ['Cheesecakes',15000,'Carrot, frutos rojos, frutos amarillos, arequipe u Oreo.'],
- ['Tortas de la casa',14000,'Zanahoria (almendras, coco o frutos secos), green velvet, red velvet, naranja y amapola, chocolate o chocoarequipe.'],
+ ['Cheesecakes',15000,'Carrot, frutos rojos, frutos amarillos, arequipe u Oreo.',[['tor-cheesecake-frutos-rojos','Cheesecake de frutos rojos'],['tor-cheesecake-arequipe','Cheesecake de arequipe']]],
+ ['Tortas de la casa',14000,'Zanahoria (almendras, coco o frutos secos), green velvet, red velvet, naranja y amapola, chocolate o chocoarequipe.',[['tor-zanahoria','Torta de zanahoria'],['tor-red-velvet','Red velvet'],['tor-green-velvet','Green velvet'],['tor-naranja-amapola','Naranja y amapola'],['tor-chocolate','Torta de chocolate']]],
  ['Torta de chocolate sin azúcar',14000,''],['Torta de zanahoria sin azúcar',15000,''],['Torta de zanahoria sin azúcar y sin gluten',18000,''],
 ]},
 { id:'postres', grupo:'Dulce', titulo:'Postres', items:[
- ['Waffle dulce',31500,'Helado de vainilla, frutos rojos, nuez garrapiñada y salsa al gusto.'],
+ ['Waffle dulce',31500,'Helado de vainilla, frutos rojos, nuez garrapiñada y salsa al gusto.','pos-waffle-dulce'],
  ['Galleta con helado',19500,''],['Brownie con helado',17500,'Brownie tibio, helado de vainilla, salsa de chocolate y arequipe.'],
  ['Caramelo irlandés',17000,'Helado, espresso, Baileys, arequipe y chocolate 65 %.'],
  ['Helado morenito',12500,'Helado de café.'],['Alfajor grande',8000,''],['Alfajor mini',3000,''],['Brownie artesanal',8000,''],['Brownie sin azúcar',7500,''],
