@@ -33,10 +33,10 @@ window.CARTA = [
  ['Papas Alimor',35000,'Cascos de papa en páprika, gratinados con mozzarella, con guacamole, queso crema, tocineta y nachos.'],
 ]},
 { id:'panes', grupo:'Cocina', titulo:'Entre panes', nota:'Los sánduches vienen con papas chips.', items:[
- ['Hamburguesa de la casa',39500,'Carne artesanal, mozzarella, tocineta, cebolla caramelizada, lechuga, tomate y salsa de ajo. Con papas a la francesa o en casco.','hamburguesa'],
+ ['Hamburguesa de la casa',39500,'Carne artesanal, mozzarella, tocineta, cebolla caramelizada, lechuga, tomate y salsa de ajo. Con papas a la francesa o en casco.'],
  ['Pollo y champiñones',41000,'Pollo desmechado, champiñones, bechamel, mozzarella, lechuga, tomate y salsa de la casa.','entrepan-pollo-champ'],
  ['Bondiola',41000,'Bondiola, mozzarella, lechuga, tomate y salsa de la casa.'],
- ['Tomate y dos quesos',39000,'Tomates deshidratados, queso crema, mozzarella, lechuga y tomate fresco.'],
+ ['Tomate y dos quesos',39000,'Tomates deshidratados, queso crema, mozzarella, lechuga y tomate fresco.','entrepan-tomate-quesos'],
  ['Pollo y maicitos',39000,'Pollo desmechado, maicitos, mozzarella, lechuga y tomate.'],
  ['Pollo',37500,'Pollo desmechado con bechamel, mozzarella, lechuga y tomate.'],
  ['Jamón y queso',37500,'Jamón y mozzarella, con lechuga, tomate y salsa de la casa.'],
