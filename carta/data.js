@@ -10,7 +10,7 @@ window.CARTA = [
  ['Waffle Mediterráneo',39500,'Waffle de yuca, huevos pochados, tomates deshidratados, aguacate, ajonjolí, queso crema y salsa mediterránea de yogur griego.','des-waffle-mediterraneo'],
  ['Margarita',38000,'Dos tostadas de pan campo selladas en huevo, con mozzarella, jamón, tocineta caramelizada, aguacate y lechuga. Con papaya fresca.','des-margarita'],
  ['Cacerola napolitana',34500,'Huevos en salsa napolitana con parmesano, pan brioche y brotes frescos.','des-cacerola'],
- ['Desayuno Francés',32500,'Pan artesanal caramelizado con canela, miel y panela orgánica, fresas, arándanos, huevos revueltos, tocineta y queso crema.','des-portada'],
+ ['Desayuno Francés',32500,'Pan artesanal caramelizado con canela, miel y panela orgánica, fresas, arándanos, huevos revueltos, tocineta y queso crema.'],
  ['Tostadas francesas',31500,'Pan artesanal caramelizado con canela, miel y panela orgánica, fresas, arándanos y queso crema. Tocineta caramelizada opcional +$4.000.','tostadas-francesas'],
 ]},
 { id:'desayunos', grupo:'Mañanas', titulo:'Desayunos', items:[
