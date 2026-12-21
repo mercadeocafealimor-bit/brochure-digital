@@ -4,7 +4,7 @@
 window.CARTA = [
 { id:'desayunos', grupo:'Mañanas', titulo:'Desayunos', items:[
  ['Tostadas francesas',31500,'Pan artesanal caramelizado con canela, miel y panela orgánica, fresas, arándanos y queso crema. Tocineta caramelizada opcional +$4.000.','tostadas-francesas'],
- ['Crostini','Por confirmar','Tostadas con huevos pochados.'],
+ ['Crostini','Próximamente','Tostadas con huevos pochados.'],
  ['Waffle Mediterráneo',39500,'Waffle de yuca, huevos pochados, tomates deshidratados, aguacate, ajonjolí, queso crema y salsa mediterránea de yogur griego.','des-waffle-mediterraneo'],
  ['Waffle salado',39500,'Waffle de yuca, queso crema, tomates confitados, tocineta crujiente y huevos a elección (revueltos o fritos).','waffle-salado'],
  ['Margarita',38000,'Dos tostadas de pan campo selladas en huevo, con mozzarella, jamón, tocineta caramelizada, aguacate y lechuga. Con papaya fresca.','des-margarita'],
@@ -20,9 +20,9 @@ window.CARTA = [
  ['Papas Alimor',35000,'Cascos de papa en páprika, gratinados con mozzarella, con guacamole, queso crema, tocineta y nachos.'],
 ]},
 { id:'focaccias', grupo:'Cocina', titulo:'Focaccias', nota:'En pan focaccia artesanal de la casa.', items:[
- ['Focaccia de porchetta','Por confirmar','Porchetta, stracciatella, tomate, mézclum y reducción de balsámico.'],
- ['Focaccia salsiccia toscana','Por confirmar','Salsiccia, stracciatella, salsa mediterránea (aceitunas verdes, parmesano rallado, tomate deshidratado y aceite de oliva), cebolla caramelizada y mézclum.'],
- ['Focaccia italiana','Por confirmar','Mortadela de pistacho, stracciatella, pesto, tomates deshidratados, cebolla caramelizada y mézclum.'],
+ ['Focaccia de porchetta','Próximamente','Porchetta, stracciatella, tomate, mézclum y reducción de balsámico.'],
+ ['Focaccia salsiccia toscana','Próximamente','Salsiccia, stracciatella, salsa mediterránea (aceitunas verdes, parmesano rallado, tomate deshidratado y aceite de oliva), cebolla caramelizada y mézclum.'],
+ ['Focaccia italiana','Próximamente','Mortadela de pistacho, stracciatella, pesto, tomates deshidratados, cebolla caramelizada y mézclum.'],
 ]},
 { id:'pastas', grupo:'Cocina', titulo:'Pastas', nota:'Elige pasta larga o corta.', items:[
  ['Pollo y champiñones',49000,'Pollo de 130 g en julianas, champiñones, parmesano y salsa de crema. Con pan baguette.','pasta-crema'],
@@ -51,8 +51,8 @@ window.CARTA = [
  ['New York (300 g)',61900,'Corte americano entero a la parrilla, con sal y pimienta. Recomendado hasta término tres cuartos.'],
  ['Solomito de res (300 g)',59900,'A la parrilla, con sal y pimienta.'],
  ['Salmón a la criolla',79000,'Lomo de salmón de 240 g con mantequilla de finas hierbas, ajo, romero y limón, sobre mézclum y tomate uvalina, con criolla de mango de la casa.'],
- ['Cañón de cerdo en salsa cremosa','Por confirmar','Tournedó de cañón de cerdo de 250 g con champiñones sellados y salsa de crema y vino tinto, sobre puré de papa blanca.'],
- ['Pasta frutos del mar','Por confirmar','Fettuccine en salsa huancaína con vino blanco, anillos de calamar, camarones, almejas, perejil y limón. Parmesano a tu elección.'],
+ ['Cañón de cerdo en salsa cremosa','Próximamente','Tournedó de cañón de cerdo de 250 g con champiñones sellados y salsa de crema y vino tinto, sobre puré de papa blanca.'],
+ ['Pasta frutos del mar','Próximamente','Fettuccine en salsa huancaína con vino blanco, anillos de calamar, camarones, almejas, perejil y limón. Parmesano a tu elección.'],
 ]},
 
 /* ---------- BEBIDAS ---------- */
