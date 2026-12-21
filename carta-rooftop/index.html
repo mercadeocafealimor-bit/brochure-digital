@@ -257,6 +257,9 @@ h3.sub{font-family:'Poppins';font-weight:600;font-size:13px;letter-spacing:.14em
 .paisaje{position:fixed;left:0;right:0;bottom:0;height:46vh;z-index:0;pointer-events:none;background:url(img/montanas.webp) center bottom/cover;opacity:.2;
   -webkit-mask-image:linear-gradient(180deg,transparent 0,#000 55%);mask-image:linear-gradient(180deg,transparent 0,#000 55%)}
 main,.nores{position:relative;z-index:1}
+/* las fotos que entran por los lados y las galerías anchas se recortan en el borde de la pantalla
+   (clip no crea zona de desplazamiento: menú fijo y carruseles siguen igual) */
+main{overflow-x:clip}
 /* lluvia de fondo: pizzas del rooftop, granos de café y el logo de Alimor en café.
    Queda fija detrás del menú (debajo de letras, fotos y gráficos), muy suave. */
 .lluvia{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
